@@ -4,7 +4,7 @@ Smart personal wealth & finance manager for Egypt (Android).
 
 - Website: https://sakamans.com/
 - English: https://sakamans.com/en/
-- Google Play: https://play.google.com/store/apps/details?id=com.sakamans.app
+- Google Play: Coming soon (قريباً)
 - Support: support@sakamans.com
 - Privacy: privacy@sakamans.com
 - Billing: billing@sakamans.com

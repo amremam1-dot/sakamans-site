@@ -404,6 +404,14 @@ html[dir="rtl"] .drawer-panel { transform: translateX(-100%); }
   padding: 8px 16px;
   font-size: 0.85rem;
 }
+.btn-soon,
+.btn[disabled] {
+  opacity: 0.72;
+  cursor: not-allowed !important;
+  pointer-events: none;
+  transform: none !important;
+  filter: saturate(0.7);
+}
 
 /* Hero Section */
 .hero {
