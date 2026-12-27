@@ -75,10 +75,9 @@
       <div class="step-head"><div class="step-num">1</div><div><h2 style="font-size:1.1rem;">ربط حسابك في التطبيق</h2></div></div>
       <div id="loggedOutArea">
         <button class="btn-google" onclick="signInGoogle()">🌐 الدخول السريع بحساب Google</button>
-        <div style="margin-top:12px; display:flex; gap:8px; flex-wrap:wrap;">
-          <input id="quickEmail" class="inp" style="flex:1; margin-top:0;" type="email" dir="ltr" placeholder="أو اكتب بريدك المسجل في التطبيق للتحقق السريع..." />
-          <button class="btn-main" style="width:auto; margin-top:0; padding:0 18px;" onclick="checkEmailQuick()">تحقق 🔍</button>
-        </div>
+        <p style="margin-top:10px; font-size:.86rem; color:var(--muted);">
+          لحماية خصوصية المستخدمين، التحقق من الحساب والباقة الحالية يتم فقط بعد تسجيل الدخول الآمن بحساب Google المسجل في التطبيق.
+        </p>
       </div>
       <div id="loggedInArea" style="display:none; padding:12px; border-radius:12px; background:rgba(16,185,129,.14); border:1px solid #10b981; color:var(--text);">
         <strong id="accLabel">تم ربط الحساب</strong>
@@ -132,12 +131,22 @@
     let sel = { plan: 'pro', billingCycle: 'annual', amountEgp: 649 };
     let verifiedEmail = '';
 
-    firebase.auth().onAuthStateChanged((u) => {
+    firebase.auth().onAuthStateChanged(async (u) => {
       if (u && !u.isAnonymous) {
         verifiedEmail = u.email || '';
         document.getElementById('loggedOutArea').style.display = 'none';
         document.getElementById('loggedInArea').style.display = 'block';
         document.getElementById('accLabel').textContent = '✓ متصل: ' + (u.displayName || u.email);
+        try {
+          const token = await u.getIdToken();
+          const res = await fetch(ENDPOINT, { headers: { Authorization: 'Bearer ' + token } });
+          if (res.ok) {
+            const d = await res.json();
+            if (d.exists && d.plan) {
+              showBanner('authStatusBanner', '✓ حسابك مربوط بنجاح — الباقة الحالية: ' + String(d.plan).toUpperCase(), false);
+            }
+          }
+        } catch (_) {}
       } else {
         document.getElementById('loggedOutArea').style.display = 'block';
         document.getElementById('loggedInArea').style.display = 'none';
@@ -146,27 +155,17 @@
 
     function signInGoogle() {
       const p = new firebase.auth.GoogleAuthProvider();
-      firebase.auth().signInWithPopup(p).catch((e) => showBanner('authStatusBanner', e.message, true));
+      firebase.auth().signInWithPopup(p).catch((e) => {
+        if (e && e.code === 'auth/unauthorized-domain') {
+          showBanner('authStatusBanner', 'الدومين sakamans.com محتاج يتضاف في Firebase Auth → Authorized domains (يمكنك الدخول مؤقتاً من https://mahfazti-app-eg.web.app/billing.html).', true);
+        } else {
+          showBanner('authStatusBanner', e.message || 'تعذر تسجيل الدخول حالياً.', true);
+        }
+      });
     }
     function signOutAccount() {
       verifiedEmail = '';
       firebase.auth().signOut();
-    }
-    async function checkEmailQuick() {
-      const em = document.getElementById('quickEmail').value.trim();
-      if (!em) return;
-      try {
-        const res = await fetch(ENDPOINT + '?email=' + encodeURIComponent(em));
-        const d = await res.json();
-        if (d.exists) {
-          verifiedEmail = em;
-          showBanner('authStatusBanner', '✓ تم العثور على حسابك (' + d.email + ') — الباقة الحالية: ' + d.plan.toUpperCase(), false);
-        } else {
-          showBanner('authStatusBanner', 'لم يتم العثور على حساب بهذا البريد. تأكد من البريد المسجل في التطبيق.', true);
-        }
-      } catch {
-        showBanner('authStatusBanner', 'تعذر التحقق من البريد حالياً.', true);
-      }
     }
     function pickPlan(plan, cycle, amt) {
       sel = { plan, billingCycle: cycle, amountEgp: amt };
