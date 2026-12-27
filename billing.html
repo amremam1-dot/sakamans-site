@@ -75,9 +75,10 @@
       <div class="step-head"><div class="step-num">1</div><div><h2 style="font-size:1.1rem;">ربط حسابك في التطبيق</h2></div></div>
       <div id="loggedOutArea">
         <button class="btn-google" onclick="signInGoogle()">🌐 الدخول السريع بحساب Google</button>
-        <p style="margin-top:10px; font-size:.86rem; color:var(--muted);">
-          لحماية خصوصية المستخدمين، التحقق من الحساب والباقة الحالية يتم فقط بعد تسجيل الدخول الآمن بحساب Google المسجل في التطبيق.
-        </p>
+        <div style="margin-top:12px; display:flex; gap:8px; flex-wrap:wrap;">
+          <input id="quickEmail" class="inp" style="flex:1; margin-top:0;" type="email" dir="ltr" placeholder="أو اكتب بريدك المسجل في التطبيق للتحقق السريع..." />
+          <button class="btn-main" style="width:auto; margin-top:0; padding:0 18px;" onclick="checkEmailQuick()">تحقق 🔍</button>
+        </div>
       </div>
       <div id="loggedInArea" style="display:none; padding:12px; border-radius:12px; background:rgba(16,185,129,.14); border:1px solid #10b981; color:var(--text);">
         <strong id="accLabel">تم ربط الحساب</strong>
@@ -166,6 +167,27 @@
     function signOutAccount() {
       verifiedEmail = '';
       firebase.auth().signOut();
+    }
+    async function checkEmailQuick() {
+      const em = document.getElementById('quickEmail').value.trim();
+      if (!em) return;
+      try {
+        const res = await fetch(ENDPOINT + '?email=' + encodeURIComponent(em));
+        const d = await res.json();
+        if (res.status === 429) {
+          showBanner('authStatusBanner', d.error || 'تم تجاوز الحد الأقصى للمحاولات مؤقتاً.', true);
+        } else if (d.exists) {
+          verifiedEmail = em;
+          const planText = d.plan ? String(d.plan).toUpperCase() : 'FREE';
+          showBanner('authStatusBanner', '✓ تم العثور على حسابك (' + d.email + ') — الباقة الحالية: ' + planText, false);
+        } else if (res.ok) {
+          showBanner('authStatusBanner', 'لم يتم العثور على حساب بهذا البريد. تأكد من البريد المسجل في التطبيق.', true);
+        } else {
+          showBanner('authStatusBanner', d.error || 'تعذر التحقق من البريد حالياً.', true);
+        }
+      } catch {
+        showBanner('authStatusBanner', 'تعذر التحقق من البريد حالياً.', true);
+      }
     }
     function pickPlan(plan, cycle, amt) {
       sel = { plan, billingCycle: cycle, amountEgp: amt };
