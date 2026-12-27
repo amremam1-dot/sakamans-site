@@ -104,6 +104,24 @@
       });
     }
 
+    // 7. Pricing Billing Toggle (Annual / Monthly)
+    const toggleBtns = document.querySelectorAll('[data-billing-cycle]');
+    if (toggleBtns.length) {
+      function setCycle(cycle) {
+        toggleBtns.forEach((b) => b.classList.toggle('active', b.getAttribute('data-billing-cycle') === cycle));
+        document.querySelectorAll('[data-price-annual][data-price-monthly]').forEach((el) => {
+          el.textContent = cycle === 'annual' ? el.getAttribute('data-price-annual') : el.getAttribute('data-price-monthly');
+        });
+        document.querySelectorAll('[data-note-annual][data-note-monthly]').forEach((el) => {
+          el.textContent = cycle === 'annual' ? el.getAttribute('data-note-annual') : el.getAttribute('data-note-monthly');
+        });
+      }
+      toggleBtns.forEach((btn) => {
+        btn.addEventListener('click', () => setCycle(btn.getAttribute('data-billing-cycle')));
+      });
+      setCycle('annual');
+    }
+
     // 6. Scroll Reveal Observer
     const reveals = document.querySelectorAll('.reveal');
     if ('IntersectionObserver' in window && reveals.length) {

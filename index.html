@@ -45,11 +45,13 @@
         "url": "https://sakamans.com/",
         "downloadUrl": "https://play.google.com/store/apps/details?id=com.sakamans.app",
         "description": "مديرك المالي الشخصي الذكي لإدارة المحافظ والحسابات البنكية والذهب والعملات والالتزامات والضمانات مع مستشار مالي بالذكاء الاصطناعي.",
-        "offers": {
-          "@type": "Offer",
-          "price": "0",
-          "priceCurrency": "EGP"
-        }
+        "offers": [
+          { "@type": "Offer", "name": "Free", "price": "0", "priceCurrency": "EGP" },
+          { "@type": "Offer", "name": "PRO Monthly", "price": "79", "priceCurrency": "EGP" },
+          { "@type": "Offer", "name": "PRO Annual", "price": "649", "priceCurrency": "EGP" },
+          { "@type": "Offer", "name": "VIP Monthly", "price": "149", "priceCurrency": "EGP" },
+          { "@type": "Offer", "name": "VIP Annual", "price": "1199", "priceCurrency": "EGP" }
+        ]
       },
       {
         "@type": "Organization",
@@ -185,38 +187,68 @@
         <div class="grid-3">
           <article class="card reveal">
             <div class="card-icon">💳</div>
-            <h3>كل محافظك وحساباتك</h3>
-            <p>اجمع حساباتك البنكية، الكاش، فودافون كاش، إنستاباي، وكروت الائتمان مع حساب السيولة المتاحة وصافي الثروة بعد الديون.</p>
+            <h3>السيولة الحقيقية والثروة بدون ازدواجية</h3>
+            <p>اجمع البنوك، الكاش، المحافظ، وكروت الائتمان (<code>full / due</code>) مع خصم احتياطي الطوارئ وحساب صافي المتاح، وأقساط الكروت التلقائية بدون احتساب المصروف مرتين.</p>
+            <div class="pillar-chips">
+              <span class="pillar-chip">حسابات متعددة العملات</span>
+              <span class="pillar-chip">عزل العُهد والتحويلات</span>
+              <span class="pillar-chip">تقسيم الفواتير userShare</span>
+            </div>
           </article>
 
           <article class="card reveal">
             <div class="card-icon teal">🤖</div>
-            <h3>المستشار المالي الذكي (AI)</h3>
-            <p>اسأل السكمنص بالعربي عن مصاريفك، قرارات الشراء، أو خطط السداد — يرد عليك من بياناتك الحقيقية مش نصائح عامة.</p>
+            <h3>مستشار مالي ذكي (Sakamans AI CFO)</h3>
+            <p>اسأل بالعربي أو سجّل مصروفك بالصوت أو الشات — اختار أسلوب المستشار (<strong>متوازن</strong>، <strong>محلل CFO</strong>، أو <strong>حازم</strong>) ومع باقة VIP بيحتفظ بذاكرة CFO دائمة لأهدافك.</p>
+            <div class="pillar-chips">
+              <span class="pillar-chip">إدخال بالصوت الذكي</span>
+              <span class="pillar-chip">مسح الفواتير OCR</span>
+              <span class="pillar-chip">ذاكرة CFO (VIP)</span>
+            </div>
           </article>
 
           <article class="card reveal">
             <div class="card-icon">🪙</div>
-            <h3>الذهب، العملات، والاستثمارات</h3>
-            <p>تابع سبائكك وعملاتك الذهبية والشهادات البنكية والأسهم والعملات الأجنبية مع تسعير لحظي وحساب الأرباح والخسائر.</p>
+            <h3>الاستثمارات والذهب والعملات وBinance</h3>
+            <p>تابع السبائك وعيار 21/24، الشهادات البنكية وعائدها الشهري، الأسهم، والعملات، مع ربط <strong>Binance</strong> لحظياً، ومحاكي صدمات السوق وتسييل الذهب والتعدين.</p>
+            <div class="pillar-chips">
+              <span class="pillar-chip">أسعار لحظية 24/7</span>
+              <span class="pillar-chip">ربط Binance (VIP)</span>
+              <span class="pillar-chip">محاكي السوق (VIP)</span>
+            </div>
           </article>
 
           <article class="card reveal">
             <div class="card-icon teal">📩</div>
-            <h3>قراءة رسائل البنوك تلقائياً</h3>
-            <p>وفّر وقت التسجيل اليدوي: حوّل رسائل السحب والإيداع والمشتريات من البنوك المصرية إلى معاملات مصنّفة فوراً وبخصوصية كاملة.</p>
+            <h3>أتمتة رسائل البنوك (SMS Hub)</h3>
+            <p>حّول رسائل البنوك المصرية (CIB، الأهلي، مصر، QNB، فودافون كاش، إنستاباي) لمعاملات مصنّفة تلقائياً مع قواعد تصنيف مخصصة — بدون أي باسورد بنكي أو OTP.</p>
+            <div class="pillar-chips">
+              <span class="pillar-chip">15 SMS مجاناً/شهر</span>
+              <span class="pillar-chip">بلا حدود في PRO</span>
+              <span class="pillar-chip">قراءة محلية آمنة</span>
+            </div>
           </article>
 
           <article class="card reveal">
             <div class="card-icon">📅</div>
-            <h3>الالتزامات والأقساط والضمانات</h3>
-            <p>تنبيهات ذكية قبل مواعيد الفواتير والأقساط والاشتراكات والضمانات عشان ماتنساش أي دفعة وماتدفعش غرامات تأخير.</p>
+            <h3>الالتزامات، الجمعيات، السيارة والضمانات</h3>
+            <p>أقساط بسيطة أو بزيادة سنوية، جمعيات بأدوار القبض، مصاريف ووقود وصيانة السيارة، ضمانات الأجهزة، السندات، الهدايا، ومشاريع P&amp;L وميزانية البيت المشتركة.</p>
+            <div class="pillar-chips">
+              <span class="pillar-chip">جمعيات وأقساط</span>
+              <span class="pillar-chip">السيارة والضمانات</span>
+              <span class="pillar-chip">مشاريع P&amp;L (VIP)</span>
+            </div>
           </article>
 
           <article class="card reveal">
-            <div class="card-icon teal">📊</div>
-            <h3>تقارير وتحليلات واضحة</h3>
-            <p>اعرف فلوسك بتروح فين بالظبط مع رسوم بيانية واضحة، مقارنات شهرية، ومؤشرات السيولة والطوارئ ومعدل الادخار.</p>
+            <div class="card-icon teal">🛡️</div>
+            <h3>تقارير، نسخ مشفّر، وخزنة سرية</h3>
+            <p>تصدير <strong>PDF / Excel / CSV</strong>، نسخ احتياطي تلقائي على <strong>Google Drive</strong> بتشفير <strong>AES-256</strong>، سلة محذوفات، قفل المزايا، وخزنة كلمات المرور والورثة (Guardian Vault) في VIP.</p>
+            <div class="pillar-chips">
+              <span class="pillar-chip">تشفير AES-256</span>
+              <span class="pillar-chip">Google Drive</span>
+              <span class="pillar-chip">Guardian Vault (VIP)</span>
+            </div>
           </article>
         </div>
       </div>
@@ -312,52 +344,105 @@
     <section id="pricing" class="section section-alt">
       <div class="container">
         <div class="section-head reveal">
-          <span class="section-tag">خطط مرنة وشفافة</span>
-          <h2>ابدأ مجاناً وارتقِ وقت ما تحتاج</h2>
-          <p>تقدر تجرّب السكمنص بكل هدوء وتفعل الباقة المناسبة لك في أي وقت من التطبيق أو عبر إنستاباي.</p>
+          <span class="section-tag">الباقات والأسعار الرسمية</span>
+          <h2>ابدأ مجاناً أو فعّل تجربة PRO لمدة 7 أيام بضغطة واحدة</h2>
+          <p>أسعار السكمنص الحقيقية والشفافة — ولا تُحذف أي بيانات قديمة عند انتهاء أي باقة.</p>
+        </div>
+
+        <div class="billing-toggle-wrap reveal">
+          <div class="billing-toggle" role="group" aria-label="دورة الفوترة">
+            <button type="button" data-billing-cycle="annual" class="active">سنوي</button>
+            <button type="button" data-billing-cycle="monthly">شهري</button>
+          </div>
+          <span class="save-badge">وفّر حتى 33% سنوياً</span>
         </div>
 
         <div class="grid-3">
+          <!-- Free -->
           <div class="pricing-card reveal">
-            <h3>البداية المجانية</h3>
+            <h3>المجانية (Free)</h3>
             <div class="price-num">0 ج.م</div>
-            <p style="color:var(--muted)">مناسبة لترتيب مصاريفك ومحافظك الأساسية</p>
+            <p style="color:var(--muted)">مناسبة للبداية وترتيب أساسياتك اليومية</p>
             <ul class="price-list">
-              <li>إدارة الحسابات والمحافظ الأساسية</li>
-              <li>تسجيل الدخل والمصروفات والتحويلات</li>
-              <li>متابعة أسعار الذهب والعملات</li>
-              <li>أمان وعزل كامل لبياناتك</li>
+              <li>حسابان (2 Wallets) + كارت ائتمان واحد</li>
+              <li>أصلان (2 Assets) + مشروع واحد</li>
+              <li>جمعية واحدة + قسطان + 5 سجلات سيارة</li>
+              <li>15 رسالة SMS تلقائية شهرياً</li>
+              <li>5 رسائل AI + 2 صوت/OCR يومياً</li>
+              <li>لا تُحذف بياناتك القديمة أبداً</li>
             </ul>
-            <a href="https://play.google.com/store/apps/details?id=com.sakamans.app" class="btn btn-outline" target="_blank" rel="noopener">ابدأ الآن</a>
+            <a href="https://play.google.com/store/apps/details?id=com.sakamans.app" class="btn btn-outline" target="_blank" rel="noopener">ابدأ مجاناً</a>
           </div>
 
+          <!-- PRO -->
           <div class="pricing-card featured reveal">
             <span class="pricing-ribbon">الأكثر طلباً</span>
             <h3>باقة PRO</h3>
-            <div class="price-num">اشتراك مرن</div>
-            <p style="color:var(--muted)">قوة كاملة لإدارة ثروتك والذكاء الاصطناعي</p>
+            <div class="price-num" data-price-annual="649 ج.م / سنة" data-price-monthly="79 ج.م / شهر">649 ج.م / سنة</div>
+            <p style="color:var(--muted)" data-note-annual="≈ 54 ج.م/شهرياً (وفّر 31%) • تجربة مجانية 7 أيام" data-note-monthly="تُجدد شهرياً • تجربة مجانية 7 أيام">≈ 54 ج.م/شهرياً (وفّر 31%) • تجربة مجانية 7 أيام</p>
             <ul class="price-list">
-              <li>كل مميزات البداية المجانية</li>
-              <li>المستشار المالي بالذكاء الاصطناعي (AI)</li>
-              <li>قراءة رسائل البنوك تلقائياً</li>
-              <li>تقارير وتحليلات متقدمة وتصدير</li>
-              <li>دعم أولوية عبر البريد الرسمي</li>
+              <li>حسابات، كروت، أقساط، جمعيات وSMS بلا حدود</li>
+              <li>قواعد تصنيف SMS سحابية مخصصة</li>
+              <li>40 رسالة AI + 25 صوت/OCR يومياً</li>
+              <li>تصدير PDF / Excel / CSV</li>
+              <li>نسخ Google Drive + تشفير AES-256</li>
+              <li>السيارة، الضمانات، السندات، الهدايا، وسلة المحذوفات وقفل المزايا</li>
             </ul>
-            <a href="/billing.html" class="btn btn-gold">تفاصيل الاشتراك وتفعيل إنستاباي</a>
+            <a href="/billing.html" class="btn btn-gold">اشترك عبر إنستاباي أو Google Play</a>
           </div>
 
+          <!-- VIP -->
           <div class="pricing-card reveal">
-            <h3>تفعيل سهل عبر إنستاباي</h3>
-            <div class="price-num">دقائق</div>
-            <p style="color:var(--muted)">لو حابب تفعّل اشتراكك مباشرة من مصر بدون كارت</p>
+            <span class="pricing-ribbon" style="background:linear-gradient(135deg,#10B981,#087F6E);color:#fff">الأقوى للثروة</span>
+            <h3>باقة VIP 👑</h3>
+            <div class="price-num" data-price-annual="1,199 ج.م / سنة" data-price-monthly="149 ج.م / شهر">1,199 ج.م / سنة</div>
+            <p style="color:var(--muted)" data-note-annual="≈ 100 ج.م/شهرياً (وفّر 33%) • خصم فرق السعر من PRO" data-note-monthly="تُجدد شهرياً • خصم فرق السعر عند الترقية من PRO">≈ 100 ج.م/شهرياً (وفّر 33%) • خصم فرق السعر من PRO</p>
             <ul class="price-list">
-              <li>تحويل فوري عبر InstaPay</li>
-              <li>تأكيد سريع من فريق الدعم</li>
-              <li>إدارة واضحة لتاريخ التجديد</li>
-              <li>دعم مباشر: billing@sakamans.com</li>
+              <li>كل مزايا باقة PRO بالكامل</li>
+              <li>200 رسالة AI + 100 صوت/OCR يومياً</li>
+              <li>ربط Binance + محاكي السوق وتسييل الذهب</li>
+              <li>التعدين + العُهد + مشاريع P&amp;L + ميزانية البيت</li>
+              <li>الخزنة السرية (Password &amp; Guardian Vault)</li>
+              <li>External API + ذاكرة CFO + أولوية الدعم</li>
             </ul>
-            <a href="/billing-easy.html" class="btn btn-teal">تفعيل عبر إنستاباي</a>
+            <a href="/billing.html" class="btn btn-teal">تفعيل VIP الآن</a>
           </div>
+        </div>
+
+        <div class="vip-note reveal">
+          💡 <strong>ترقية عادلة (Proration):</strong> لو أنت مشترك بالفعل في <strong>PRO</strong> وحابب تترقى لـ <strong>VIP</strong>، التطبيق بيخصم لك قيمة الأيام المتبقية في اشتراكك تلقائياً وتدفع الفرق فقط! • تقدر كمان تفعّل عبر إنستاباي (<code>amremam@instapay</code>) بنظام الأمانة الفوري لمدة 48 ساعة.
+        </div>
+
+        <!-- Full Feature Comparison Matrix -->
+        <div class="matrix-wrap reveal">
+          <table class="matrix-table" aria-label="مقارنة الباقات التفصيلية">
+            <thead>
+              <tr>
+                <th>الميزة</th>
+                <th>Free</th>
+                <th class="col-pro">PRO</th>
+                <th class="col-vip">VIP</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>الحسابات والمحافظ (Wallets)</td><td>2</td><td>غير محدود</td><td>غير محدود</td></tr>
+              <tr><td>كروت الائتمان (Credit Cards)</td><td>1</td><td>غير محدود</td><td>غير محدود</td></tr>
+              <tr><td>الأصول (Assets)</td><td>2</td><td>غير محدود</td><td>غير محدود</td></tr>
+              <tr><td>الأقساط والجمعيات</td><td>2 قسط / 1 جمعية</td><td>غير محدود</td><td>غير محدود</td></tr>
+              <tr><td>قراءة رسائل البنوك (SMS)</td><td>15 / شهر</td><td>غير محدود + قواعد مخصصة</td><td>غير محدود + قواعد مخصصة</td></tr>
+              <tr><td>المستشار المالي الذكي (AI Chat)</td><td>5 / يوم</td><td>40 / يوم</td><td>200 / يوم + ذاكرة CFO</td></tr>
+              <tr><td>الإدخال الصوتي ومسح الفواتير (Voice/OCR)</td><td>2 / يوم</td><td>25 / يوم</td><td>100 / يوم</td></tr>
+              <tr><td>تصدير PDF / Excel / CSV</td><td class="dash">—</td><td class="chk">✓</td><td class="chk">✓</td></tr>
+              <tr><td>نسخ Google Drive + تشفير AES-256</td><td class="dash">—</td><td class="chk">✓</td><td class="chk">✓</td></tr>
+              <tr><td>السيارة، الضمانات، السندات، الهدايا، وقفل المزايا</td><td>5 سجلات سيارة</td><td class="chk">✓ كامل</td><td class="chk">✓ كامل</td></tr>
+              <tr><td>ربط Binance اللحظي</td><td class="dash">—</td><td class="dash">—</td><td class="chk">✓</td></tr>
+              <tr><td>محاكي صدمات السوق وتسييل الذهب</td><td class="dash">—</td><td class="dash">—</td><td class="chk">✓</td></tr>
+              <tr><td>التعدين والعُهد وإدارة المشاريع P&amp;L</td><td>مشروع واحد</td><td>مشروع واحد</td><td class="chk">✓ غير محدود</td></tr>
+              <tr><td>ميزانية البيت المشتركة (Household)</td><td class="dash">—</td><td class="dash">—</td><td class="chk">✓</td></tr>
+              <tr><td>الخزنة السرية (Password / Guardian Vault)</td><td class="dash">—</td><td class="dash">—</td><td class="chk">✓</td></tr>
+              <tr><td>External API وأولوية الدعم الفني</td><td class="dash">—</td><td class="dash">—</td><td class="chk">✓</td></tr>
+            </tbody>
+          </table>
         </div>
       </div>
     </section>
