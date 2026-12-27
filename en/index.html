@@ -3,34 +3,210 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Sakamans — Smart Personal Wealth & Finance Manager</title>
-  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="../styles.css" />
+  <title>Sakamans (السكمنص) — Smart Personal Wealth & Finance Manager</title>
+  <meta name="description" content="Manage all your wallets, bank accounts, gold, FX, installments, warranties, and AI financial advice in one secure app built for Egypt." />
+  <meta name="theme-color" content="#0B253C" />
+  <link rel="canonical" href="https://sakamans.com/en/" />
+  <link rel="alternate" hreflang="ar" href="https://sakamans.com/" />
+  <link rel="alternate" hreflang="en" href="https://sakamans.com/en/" />
+  <link rel="alternate" hreflang="x-default" href="https://sakamans.com/" />
+
+  <link rel="icon" type="image/png" href="/assets/favicon.png" />
+  <link rel="apple-touch-icon" href="/assets/brand/sakamans-mark.png" />
+  <link rel="manifest" href="/site.webmanifest" />
+  <link rel="preload" href="/assets/fonts/cairo-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="/styles.css" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://sakamans.com/en/" />
+  <meta property="og:title" content="Sakamans — Smart Personal Wealth & Finance Manager" />
+  <meta property="og:description" content="All your wallets, gold, FX, and cashflow in one place with an AI advisor that understands your numbers." />
+  <meta property="og:image" content="https://sakamans.com/assets/screenshots/en/01_home.png" />
 </head>
 <body>
-  <header class="navbar">
-    <div class="container nav-inner">
-      <div class="brand"><span class="brand-badge">PRO</span><span class="brand-name">Sakamans</span></div>
-      <nav class="nav-links">
-        <a href="../billing.html">InstaPay Billing</a>
-        <a href="../tools/">Free Calculators</a>
-        <a href="../security.html">Security</a>
-        <a href="../index.html">العربية</a>
+  <div class="scroll-progress" aria-hidden="true"></div>
+  <div class="ambient-bg" aria-hidden="true">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+  </div>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="/en/" class="brand" aria-label="Sakamans Home">
+        <span class="brand-mark-wrap">
+          <img src="/assets/brand/sakamans-mark.png" alt="Sakamans logo" width="28" height="28" />
+        </span>
+        <span>Sakamans</span>
+        <span class="brand-badge">PRO</span>
+      </a>
+
+      <nav class="nav" aria-label="Main navigation">
+        <a href="#features" class="nav-link">Features</a>
+        <a href="#gallery" class="nav-link">Screenshots</a>
+        <a href="/tools/" class="nav-link">Free Tools</a>
+        <a href="/security.html" class="nav-link">Security</a>
+        <a href="/privacy.html" class="nav-link">Privacy</a>
+        <a href="/contact.html" class="nav-link">Contact</a>
       </nav>
-    </div>
-  </header>
-  <section class="hero">
-    <div class="container hero-grid">
-      <div class="hero-content">
-        <span class="pill">Next-Gen Personal Wealth in Egypt</span>
-        <h1>All your wallets, gold, and cashflow in one place — <span class="gold">with Sakamans</span></h1>
-        <p class="subtitle">Automatic bank SMS tracking, live gold & FX valuation, proactive AI CFO advisor, and AES-256 encrypted backups.</p>
-        <div class="cta-row">
-          <a href="https://play.google.com/store/apps/details?id=com.sakamans.app" class="btn-primary" target="_blank" rel="noopener">Get on Google Play</a>
-          <a href="../billing.html" class="btn-secondary">Activate via InstaPay</a>
-        </div>
+
+      <div class="nav-actions">
+        <a href="/" class="lang-pill" title="النسخة العربية">العربية</a>
+        <button type="button" class="icon-btn" data-theme-toggle aria-label="Toggle theme">☀️</button>
+        <a href="https://play.google.com/store/apps/details?id=com.sakamans.app" class="btn btn-gold btn-sm" target="_blank" rel="noopener">Get the App</a>
+        <button type="button" class="menu-toggle" data-drawer-open aria-label="Open menu">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
       </div>
     </div>
-  </section>
+  </header>
+
+  <div class="mobile-drawer" aria-hidden="true">
+    <div class="drawer-panel">
+      <div class="drawer-head">
+        <strong>Sakamans</strong>
+        <button type="button" class="icon-btn" data-drawer-close aria-label="Close">✕</button>
+      </div>
+      <a href="#features" class="drawer-link">Features</a>
+      <a href="#gallery" class="drawer-link">Screenshots</a>
+      <a href="/tools/" class="drawer-link">Free Tools</a>
+      <a href="/security.html" class="drawer-link">Security</a>
+      <a href="/privacy.html" class="drawer-link">Privacy</a>
+      <a href="/contact.html" class="drawer-link">Contact</a>
+      <a href="/" class="drawer-link">🌐 العربية</a>
+      <a href="https://play.google.com/store/apps/details?id=com.sakamans.app" class="btn btn-gold" style="margin-top:auto" target="_blank" rel="noopener">Google Play</a>
+    </div>
+  </div>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <span class="hero-badge">✦ Your Smart Personal Finance & Wealth Manager</span>
+        <h1>All your wallets, gold, and cashflow in <span class="text-gold-grad">one clear view</span></h1>
+        <p class="hero-lead">
+          Track bank accounts, cash, credit cards, gold, foreign currencies, installments, and warranties — powered by smart bank SMS parsing and an AI financial advisor built on your real numbers.
+        </p>
+        <div class="hero-cta">
+          <a href="https://play.google.com/store/apps/details?id=com.sakamans.app" class="btn btn-gold" target="_blank" rel="noopener">Get on Google Play</a>
+          <a href="/tools/" class="btn btn-outline">Explore Free Tools</a>
+        </div>
+        <div class="hero-trust">
+          <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><polyline points="20 6 9 17 4 12"/></svg> Strict UID data isolation</span>
+          <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><polyline points="20 6 9 17 4 12"/></svg> Live gold & FX pricing</span>
+          <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><polyline points="20 6 9 17 4 12"/></svg> No ads or data selling</span>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="floating-chip chip-top">📈 Real-time net worth & liquidity</div>
+        <div class="phone-frame">
+          <img src="/assets/screenshots/en/01_home.png" alt="Sakamans app home screen" width="330" height="586" fetchpriority="high" />
+        </div>
+        <div class="floating-chip chip-bottom">🤖 AI Financial Advisor</div>
+      </div>
+    </section>
+
+    <section id="features" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-tag">Everything in one app</span>
+          <h2>Personal wealth clarity, built for real life</h2>
+          <p>Designed around multi-currency wallets, gold savings, bank SMS alerts, and recurring commitments.</p>
+        </div>
+
+        <div class="grid-3">
+          <article class="card reveal">
+            <div class="card-icon">💳</div>
+            <h3>All Wallets & Accounts</h3>
+            <p>Bank accounts, cash, mobile wallets, and credit cards unified with real net-worth and available-liquidity calculations.</p>
+          </article>
+          <article class="card reveal">
+            <div class="card-icon teal">🤖</div>
+            <h3>AI Financial Advisor</h3>
+            <p>Ask practical questions about spending, savings, and purchases — answered directly from your own financial context.</p>
+          </article>
+          <article class="card reveal">
+            <div class="card-icon">🪙</div>
+            <h3>Gold, FX & Investments</h3>
+            <p>Track bullion, certificates, stocks, and multi-currency balances with live market valuation and P&amp;L insight.</p>
+          </article>
+          <article class="card reveal">
+            <div class="card-icon teal">📩</div>
+            <h3>Smart Bank SMS Parsing</h3>
+            <p>Turn bank transaction alerts into categorized entries automatically — zero bank passwords or OTPs ever requested.</p>
+          </article>
+          <article class="card reveal">
+            <div class="card-icon">📅</div>
+            <h3>Installments & Warranties</h3>
+            <p>Get timely reminders before bills, installments, subscriptions, and product warranties expire.</p>
+          </article>
+          <article class="card reveal">
+            <div class="card-icon teal">📊</div>
+            <h3>Clear Reports & Analytics</h3>
+            <p>Understand exactly where your money goes with monthly comparisons, savings rates, and runway indicators.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="gallery" class="section section-alt">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-tag">App Tour</span>
+          <h2>Real screens from Sakamans</h2>
+        </div>
+
+        <div class="gallery-grid">
+          <figure class="shot-card reveal" data-lightbox-src="/assets/screenshots/en/01_home.png" data-lightbox-alt="Home Dashboard">
+            <img src="/assets/screenshots/en/01_home.png" alt="Home Dashboard" loading="lazy" />
+            <figcaption class="shot-meta">Home &amp; Liquidity</figcaption>
+          </figure>
+          <figure class="shot-card reveal" data-lightbox-src="/assets/screenshots/en/03_wealth.png" data-lightbox-alt="Wealth Overview">
+            <img src="/assets/screenshots/en/03_wealth.png" alt="Wealth Overview" loading="lazy" />
+            <figcaption class="shot-meta">Wealth &amp; Assets</figcaption>
+          </figure>
+          <figure class="shot-card reveal" data-lightbox-src="/assets/screenshots/en/05_ai_advisor.png" data-lightbox-alt="AI Financial Advisor">
+            <img src="/assets/screenshots/en/05_ai_advisor.png" alt="AI Financial Advisor" loading="lazy" />
+            <figcaption class="shot-meta">AI Advisor</figcaption>
+          </figure>
+          <figure class="shot-card reveal" data-lightbox-src="/assets/screenshots/en/08_reports.png" data-lightbox-alt="Reports and Analytics">
+            <img src="/assets/screenshots/en/08_reports.png" alt="Reports and Analytics" loading="lazy" />
+            <figcaption class="shot-meta">Reports &amp; Insights</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="cta-banner reveal">
+          <h2>Take control of your money today</h2>
+          <p>Download Sakamans on Android or reach out to our team at support@sakamans.com.</p>
+          <a href="https://play.google.com/store/apps/details?id=com.sakamans.app" class="btn btn-gold" target="_blank" rel="noopener">Download on Google Play</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="border-top:none;padding-top:0">
+        <span>© 2026 Sakamans (السكمنص) — All rights reserved</span>
+        <span>
+          <a href="/privacy.html" style="margin-inline:10px">Privacy</a>
+          <a href="/security.html" style="margin-inline:10px">Security</a>
+          <a href="/terms.html" style="margin-inline:10px">Terms</a>
+          <a href="mailto:support@sakamans.com" style="margin-inline:10px;color:var(--gold-light)">support@sakamans.com</a>
+        </span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="lightbox" role="dialog" aria-modal="true" aria-label="Image preview">
+    <button type="button" class="lightbox-close" aria-label="Close">✕</button>
+    <img src="" alt="" />
+  </div>
+
+  <script src="/script.js" defer></script>
 </body>
 </html>

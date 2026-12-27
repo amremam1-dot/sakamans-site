@@ -1,0 +1,21 @@
+{
+  "name": "السكمنص — Sakamans",
+  "short_name": "السكمنص",
+  "description": "مديرك المالي الشخصي الذكي لإدارة المحافظ، الذهب، العملات، والالتزامات.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#07111C",
+  "theme_color": "#0B253C",
+  "icons": [
+    {
+      "src": "/assets/favicon.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/assets/brand/sakamans-mark.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

@@ -1,12 +1,22 @@
 # Sakamans (السكمنص)
-> Personal wealth, bank SMS tracking, gold & FX valuation, installments, gamiyat, and AI CFO assistant for Egypt.
+
+Smart personal wealth & finance manager for Egypt (Android).
+
+- Website: https://sakamans.com/
+- English: https://sakamans.com/en/
+- Google Play: https://play.google.com/store/apps/details?id=com.sakamans.app
+- Support: support@sakamans.com
+- Privacy: privacy@sakamans.com
+- Billing: billing@sakamans.com
+- Security: security@sakamans.com
 
 ## Key Pages
-- Home (AR): /index.html
-- Home (EN): /en/index.html
-- InstaPay Instant Billing: /billing.html
-- Senior-Friendly Billing: /billing-easy.html
-- Free Financial Calculators: /tools/
-- Security Architecture: /security.html
-- Privacy Policy: /privacy.html
-- Account Deletion: /delete-account.html
+- Free Financial Calculators: https://sakamans.com/tools/
+- Bank Certificate Calculator: https://sakamans.com/tools/bank-certificate-calculator.html
+- Gold Liquidation Calculator: https://sakamans.com/tools/gold-liquidation-calculator.html
+- Salary Runway Calculator: https://sakamans.com/tools/salary-runway-calculator.html
+- Privacy Policy: https://sakamans.com/privacy.html
+- Security Overview: https://sakamans.com/security.html
+- Terms of Use: https://sakamans.com/terms.html
+- Account Deletion: https://sakamans.com/delete-account.html
+- Subscriptions / InstaPay: https://sakamans.com/billing.html

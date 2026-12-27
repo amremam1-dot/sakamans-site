@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://sakamans.com/</loc><priority>1.0</priority></url>
+  <url><loc>https://sakamans.com/en/</loc><priority>0.9</priority></url>
+  <url><loc>https://sakamans.com/about.html</loc><priority>0.7</priority></url>
+  <url><loc>https://sakamans.com/contact.html</loc><priority>0.7</priority></url>
+  <url><loc>https://sakamans.com/download.html</loc><priority>0.8</priority></url>
+  <url><loc>https://sakamans.com/billing.html</loc><priority>0.7</priority></url>
+  <url><loc>https://sakamans.com/billing-easy.html</loc><priority>0.7</priority></url>
+  <url><loc>https://sakamans.com/privacy.html</loc><priority>0.6</priority></url>
+  <url><loc>https://sakamans.com/security.html</loc><priority>0.6</priority></url>
+  <url><loc>https://sakamans.com/terms.html</loc><priority>0.5</priority></url>
+  <url><loc>https://sakamans.com/delete-account.html</loc><priority>0.5</priority></url>
+  <url><loc>https://sakamans.com/tools/</loc><priority>0.8</priority></url>
+  <url><loc>https://sakamans.com/tools/bank-certificate-calculator.html</loc><priority>0.8</priority></url>
+  <url><loc>https://sakamans.com/tools/gold-liquidation-calculator.html</loc><priority>0.8</priority></url>
+  <url><loc>https://sakamans.com/tools/salary-runway-calculator.html</loc><priority>0.8</priority></url>
+</urlset>

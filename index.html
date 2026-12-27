@@ -1,117 +1,471 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ar" dir="rtl">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>السكمنص — إدارة أموالك وثروتك بذكاء</title>
-  <meta name="description" content="تطبيق السكمنص لإدارة المحافظ، المصروفات، الأصول، الذهب، الأقساط، والمستشار المالي الذكي." />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css" />
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>السكمنص (Sakamans) | مديرك المالي الشخصي الذكي — ثروتك ومحافظك في مكان واحد</title>
+  <meta name="description" content="السكمنص (Sakamans) — التطبيق المصري الأذكى لإدارة الأموال والثروة الشخصية: كل محافظك وحساباتك البنكية، الذهب والعملات لحظة بلحظة، قراءة رسائل البنوك، الالتزامات والأقساط، والمستشار المالي بالذكاء الاصطناعي." />
+  <meta name="keywords" content="السكمنص, Sakamans, تطبيق ادارة المصاريف, إدارة الثروة الشخصية, حساب الذهب, متابعة الدولار, محفظتي, المستشار المالي الذكي, تتبع الأقساط والالتزامات" />
+  <meta name="application-name" content="السكمنص" />
+  <meta name="apple-mobile-web-app-title" content="السكمنص" />
+  <meta name="theme-color" content="#0B253C" />
+  <link rel="canonical" href="https://sakamans.com/" />
+  <link rel="alternate" hreflang="ar" href="https://sakamans.com/" />
+  <link rel="alternate" hreflang="en" href="https://sakamans.com/en/" />
+  <link rel="alternate" hreflang="x-default" href="https://sakamans.com/" />
+
+  <link rel="icon" type="image/png" href="/assets/favicon.png" />
+  <link rel="apple-touch-icon" href="/assets/brand/sakamans-mark.png" />
+  <link rel="manifest" href="/site.webmanifest" />
+
+  <link rel="preload" href="/assets/fonts/cairo-arabic.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/assets/fonts/cairo-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="/styles.css" />
+
+  <!-- Open Graph / Twitter -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://sakamans.com/" />
+  <meta property="og:title" content="السكمنص (Sakamans) | مديرك المالي الشخصي الذكي" />
+  <meta property="og:description" content="فلوسك، ذهبك، حساباتك البنكية، والتزاماتك كلها في شاشة واحدة — مع مستشار مالي بالذكاء الاصطناعي." />
+  <meta property="og:image" content="https://sakamans.com/assets/screenshots/01_home.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="السكمنص (Sakamans) | مديرك المالي الشخصي الذكي" />
+  <meta name="twitter:description" content="كل محافظك، الذهب والعملات، والتزاماتك في شاشة واحدة مع السكمنص." />
+  <meta name="twitter:image" content="https://sakamans.com/assets/screenshots/01_home.png" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "السكمنص (Sakamans)",
+        "operatingSystem": "Android",
+        "applicationCategory": "FinanceApplication",
+        "url": "https://sakamans.com/",
+        "downloadUrl": "https://play.google.com/store/apps/details?id=com.sakamans.app",
+        "description": "مديرك المالي الشخصي الذكي لإدارة المحافظ والحسابات البنكية والذهب والعملات والالتزامات والضمانات مع مستشار مالي بالذكاء الاصطناعي.",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "EGP"
+        }
+      },
+      {
+        "@type": "Organization",
+        "name": "Sakamans — السكمنص",
+        "url": "https://sakamans.com/",
+        "logo": "https://sakamans.com/assets/brand/sakamans-mark.png",
+        "email": "support@sakamans.com"
+      }
+    ]
+  }
+  </script>
 </head>
 <body>
-  <header class="navbar">
-    <div class="container nav-inner">
-      <div class="brand">
+  <div class="scroll-progress" aria-hidden="true"></div>
+  <div class="ambient-bg" aria-hidden="true">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+  </div>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="/" class="brand" aria-label="السكمنص — الصفحة الرئيسية">
+        <span class="brand-mark-wrap">
+          <img src="/assets/brand/sakamans-mark.png" alt="شعار السكمنص" width="28" height="28" />
+        </span>
+        <span>السكمنص</span>
         <span class="brand-badge">PRO</span>
-        <span class="brand-name">السكمنص</span>
-      </div>
-      <nav class="nav-links">
-        <a href="#features">المزايا</a>
-        <a href="billing.html" style="color:var(--gold-light); font-weight:800;">الاشتراكات (InstaPay) ⚡</a>
-        <a href="tools/">الأدوات المجانية</a>
-        <a href="security.html">الأمان</a>
-        <a href="privacy.html">الخصوصية</a>
-        <a href="en/index.html">EN</a>
-        <a href="https://play.google.com/store/apps/details?id=com.sakamans.app" class="btn-nav" target="_blank" rel="noopener">حمّل التطبيق</a>
+      </a>
+
+      <nav class="nav" aria-label="القائمة الرئيسية">
+        <a href="#features" class="nav-link">المميزات</a>
+        <a href="#gallery" class="nav-link">صور التطبيق</a>
+        <a href="#tools" class="nav-link">الأدوات المجانية</a>
+        <a href="#pricing" class="nav-link">الباقات</a>
+        <a href="#faq" class="nav-link">الأسئلة الشائعة</a>
+        <a href="/contact.html" class="nav-link">تواصل معنا</a>
       </nav>
+
+      <div class="nav-actions">
+        <a href="/en/" class="lang-pill" title="English version">EN</a>
+        <button type="button" class="icon-btn" data-theme-toggle aria-label="تبديل المظهر">☀️</button>
+        <a href="https://play.google.com/store/apps/details?id=com.sakamans.app" class="btn btn-gold btn-sm" target="_blank" rel="noopener">حمّل التطبيق</a>
+        <button type="button" class="menu-toggle" data-drawer-open aria-label="فتح القائمة">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
     </div>
   </header>
 
-  <section class="hero">
-    <div class="container hero-grid">
-      <div class="hero-content">
-        <span class="pill">الجيل الجديد لإدارة المال الشخصي في مصر</span>
-        <h1>كل أموالك، محافظك، وأصولك في مكان واحد — <span class="gold">بذكاء السكمنص</span></h1>
-        <p class="subtitle">
-          تتبع مصروفاتك ورسائل البنوك تلقائياً، راقب صافي ثروتك والذهب والعملات، واستفد من المستشار المالي الاستباقي وتقارير PDF و Excel الاحترافية.
+  <!-- Mobile Drawer -->
+  <div class="mobile-drawer" aria-hidden="true">
+    <div class="drawer-panel">
+      <div class="drawer-head">
+        <strong>السكمنص (Sakamans)</strong>
+        <button type="button" class="icon-btn" data-drawer-close aria-label="إغلاق">✕</button>
+      </div>
+      <a href="#features" class="drawer-link">المميزات</a>
+      <a href="#gallery" class="drawer-link">صور التطبيق</a>
+      <a href="#tools" class="drawer-link">الأدوات المجانية</a>
+      <a href="#pricing" class="drawer-link">الباقات</a>
+      <a href="#faq" class="drawer-link">الأسئلة الشائعة</a>
+      <a href="/about.html" class="drawer-link">عن السكمنص</a>
+      <a href="/security.html" class="drawer-link">الأمان والخصوصية</a>
+      <a href="/contact.html" class="drawer-link">تواصل معنا</a>
+      <a href="/en/" class="drawer-link">🌐 English Version</a>
+      <a href="https://play.google.com/store/apps/details?id=com.sakamans.app" class="btn btn-gold" style="margin-top:auto" target="_blank" rel="noopener">حمّل من Google Play</a>
+    </div>
+  </div>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="hero-copy">
+        <span class="hero-badge">✦ مديرك المالي الشخصي الذكي — صُنع للسوق المصري</span>
+        <h1>فلوسك كلها قدامك في <span class="text-gold-grad">شاشة واحدة</span></h1>
+        <p class="hero-lead">
+          اجمع كل محافظك، حساباتك البنكية، كروت الائتمان، الذهب والعملات، والالتزامات والأقساط في مكان واحد — مع قراءة ذكية لرسائل البنوك ومستشار مالي بالذكاء الاصطناعي يفهم أرقامك فعلياً.
         </p>
-        <div class="cta-row">
-          <a href="https://play.google.com/store/apps/details?id=com.sakamans.app" class="btn-primary" target="_blank" rel="noopener">
-            تنزيل من Google Play
+        <div class="hero-cta">
+          <a href="https://play.google.com/store/apps/details?id=com.sakamans.app" class="btn btn-gold" target="_blank" rel="noopener">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M3 20.5v-17c0-.59.34-1.11.84-1.35L13.69 12l-9.85 9.85c-.5-.24-.84-.76-.84-1.35zm13.81-5.38L6.05 21.34l8.49-8.49 2.27 2.27zm3.35-4.31c.34.27.59.69.59 1.19s-.22.9-.57 1.18l-2.29 1.32-2.5-2.5 2.5-2.5 2.27 1.31zM6.05 2.66l10.76 6.22-2.27 2.27-8.49-8.49z"/></svg>
+            حمّل التطبيق مجاناً
           </a>
-          <a href="billing.html" class="btn-secondary">تفعيل عبر إنستاباي ⚡</a>
-          <a href="tools/" class="btn-secondary">الحاسبات المجانية 🧮</a>
+          <a href="#tools" class="btn btn-outline">جرّب الحاسبات المجانية</a>
         </div>
-        <div class="trust-row">
-          <span>تشفير AES-256 محلي</span>
-          <span>•</span>
-          <span>عمل أوفلاين ومزامنة سحابية</span>
-          <span>•</span>
-          <span>قفل بالبصمة و PIN</span>
+        <div class="hero-trust">
+          <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><polyline points="20 6 9 17 4 12"/></svg> عزل كامل لبياناتك</span>
+          <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><polyline points="20 6 9 17 4 12"/></svg> أسعار الذهب والدولار لحظياً</span>
+          <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><polyline points="20 6 9 17 4 12"/></svg> بدون بيع بيانات أو إعلانات</span>
         </div>
       </div>
-    </div>
-  </section>
 
-  <section id="features" class="section">
+      <div class="hero-visual">
+        <div class="floating-chip chip-top">📈 صافي الثروة والسيولة الفورية</div>
+        <div class="phone-frame">
+          <img src="/assets/screenshots/01_home.png" alt="واجهة تطبيق السكمنص الرئيسية" width="330" height="586" fetchpriority="high" />
+        </div>
+        <div class="floating-chip chip-bottom">🤖 مستشار مالي بالذكاء الاصطناعي</div>
+      </div>
+    </section>
+
+    <!-- Stats Strip -->
+    <section class="stats-strip reveal" aria-label="أرقام السكمنص">
+      <div class="stat-card">
+        <div class="stat-value">360°</div>
+        <div class="stat-label">رؤية كاملة لثروتك وسيولتك</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-value">AI</div>
+        <div class="stat-label">مستشار مالي يقرأ أرقامك</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-value">24/7</div>
+        <div class="stat-label">أسعار الذهب والعملات لحظياً</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-value">100%</div>
+        <div class="stat-label">خصوصية وتشفير لكل حساب</div>
+      </div>
+    </section>
+
+    <!-- Features -->
+    <section id="features" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-tag">كل اللي محتاجه في تطبيق واحد</span>
+          <h2>إدارة مالية احترافية بدون تعقيد</h2>
+          <p>مصمم مخصوص لحياتك المالية اليومية في مصر: جنيه، دولار، ذهب، محافظ إلكترونية، كروت ائتمان، ورسائل بنكية.</p>
+        </div>
+
+        <div class="grid-3">
+          <article class="card reveal">
+            <div class="card-icon">💳</div>
+            <h3>كل محافظك وحساباتك</h3>
+            <p>اجمع حساباتك البنكية، الكاش، فودافون كاش، إنستاباي، وكروت الائتمان مع حساب السيولة المتاحة وصافي الثروة بعد الديون.</p>
+          </article>
+
+          <article class="card reveal">
+            <div class="card-icon teal">🤖</div>
+            <h3>المستشار المالي الذكي (AI)</h3>
+            <p>اسأل السكمنص بالعربي عن مصاريفك، قرارات الشراء، أو خطط السداد — يرد عليك من بياناتك الحقيقية مش نصائح عامة.</p>
+          </article>
+
+          <article class="card reveal">
+            <div class="card-icon">🪙</div>
+            <h3>الذهب، العملات، والاستثمارات</h3>
+            <p>تابع سبائكك وعملاتك الذهبية والشهادات البنكية والأسهم والعملات الأجنبية مع تسعير لحظي وحساب الأرباح والخسائر.</p>
+          </article>
+
+          <article class="card reveal">
+            <div class="card-icon teal">📩</div>
+            <h3>قراءة رسائل البنوك تلقائياً</h3>
+            <p>وفّر وقت التسجيل اليدوي: حوّل رسائل السحب والإيداع والمشتريات من البنوك المصرية إلى معاملات مصنّفة فوراً وبخصوصية كاملة.</p>
+          </article>
+
+          <article class="card reveal">
+            <div class="card-icon">📅</div>
+            <h3>الالتزامات والأقساط والضمانات</h3>
+            <p>تنبيهات ذكية قبل مواعيد الفواتير والأقساط والاشتراكات والضمانات عشان ماتنساش أي دفعة وماتدفعش غرامات تأخير.</p>
+          </article>
+
+          <article class="card reveal">
+            <div class="card-icon teal">📊</div>
+            <h3>تقارير وتحليلات واضحة</h3>
+            <p>اعرف فلوسك بتروح فين بالظبط مع رسوم بيانية واضحة، مقارنات شهرية، ومؤشرات السيولة والطوارئ ومعدل الادخار.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Screenshot Gallery -->
+    <section id="gallery" class="section section-alt">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-tag">جولة داخل التطبيق</span>
+          <h2>شاشات حقيقية من تطبيق السكمنص</h2>
+          <p>اضغط على أي صورة لعرضها بالحجم الكامل.</p>
+        </div>
+
+        <div class="gallery-grid">
+          <figure class="shot-card reveal" data-lightbox-src="/assets/screenshots/01_home.png" data-lightbox-alt="الرئيسية وصافي الرصيد">
+            <img src="/assets/screenshots/01_home.png" alt="الرئيسية وصافي الرصيد" loading="lazy" />
+            <figcaption class="shot-meta">الرئيسية والسيولة</figcaption>
+          </figure>
+          <figure class="shot-card reveal" data-lightbox-src="/assets/screenshots/02_quick_add.png" data-lightbox-alt="الإضافة السريعة">
+            <img src="/assets/screenshots/02_quick_add.png" alt="الإضافة السريعة" loading="lazy" />
+            <figcaption class="shot-meta">الإضافة السريعة</figcaption>
+          </figure>
+          <figure class="shot-card reveal" data-lightbox-src="/assets/screenshots/03_wealth.png" data-lightbox-alt="خريطة الثروة">
+            <img src="/assets/screenshots/03_wealth.png" alt="خريطة الثروة" loading="lazy" />
+            <figcaption class="shot-meta">الثروة والأصول</figcaption>
+          </figure>
+          <figure class="shot-card reveal" data-lightbox-src="/assets/screenshots/04_investments.png" data-lightbox-alt="الاستثمارات والذهب">
+            <img src="/assets/screenshots/04_investments.png" alt="الاستثمارات والذهب" loading="lazy" />
+            <figcaption class="shot-meta">الاستثمارات والذهب</figcaption>
+          </figure>
+          <figure class="shot-card reveal" data-lightbox-src="/assets/screenshots/05_ai_advisor.png" data-lightbox-alt="المستشار المالي الذكي">
+            <img src="/assets/screenshots/05_ai_advisor.png" alt="المستشار المالي الذكي" loading="lazy" />
+            <figcaption class="shot-meta">المستشار الذكي (AI)</figcaption>
+          </figure>
+          <figure class="shot-card reveal" data-lightbox-src="/assets/screenshots/06_commitments.png" data-lightbox-alt="الالتزامات والأقساط">
+            <img src="/assets/screenshots/06_commitments.png" alt="الالتزامات والأقساط" loading="lazy" />
+            <figcaption class="shot-meta">الالتزامات والأقساط</figcaption>
+          </figure>
+          <figure class="shot-card reveal" data-lightbox-src="/assets/screenshots/07_transactions.png" data-lightbox-alt="سجل المعاملات">
+            <img src="/assets/screenshots/07_transactions.png" alt="سجل المعاملات" loading="lazy" />
+            <figcaption class="shot-meta">سجل المعاملات</figcaption>
+          </figure>
+          <figure class="shot-card reveal" data-lightbox-src="/assets/screenshots/08_reports.png" data-lightbox-alt="التقارير والتحليلات">
+            <img src="/assets/screenshots/08_reports.png" alt="التقارير والتحليلات" loading="lazy" />
+            <figcaption class="shot-meta">التقارير والتحليلات</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Free Financial Calculators -->
+    <section id="tools" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-tag">أدوات ويب مجانية 100%</span>
+          <h2>حاسبات مالية جاهزة للاستخدام فوراً</h2>
+          <p>استخدم أدوات السكمنص المجانية مباشرة من المتصفح بدون تسجيل أو تحميل.</p>
+        </div>
+
+        <div class="grid-3">
+          <div class="card tool-card reveal">
+            <div>
+              <div class="card-icon">🏦</div>
+              <h3>حاسبة الشهادات البنكية</h3>
+              <p>احسب العائد الشهري والسنوي لشهادات الادخار وقارن بين نسب الفائدة ودوريات الصرف بدقة.</p>
+            </div>
+            <a href="/tools/bank-certificate-calculator.html" class="tool-link">افتح الحاسبة ←</a>
+          </div>
+
+          <div class="card tool-card reveal">
+            <div>
+              <div class="card-icon teal">🥇</div>
+              <h3>حاسبة تسييل الذهب</h3>
+              <p>اعرف صافي قيمة بيع ذهبك بعد حساب العيار والمصنعية وفروق الأسعار قبل ما تنزل الصاغة.</p>
+            </div>
+            <a href="/tools/gold-liquidation-calculator.html" class="tool-link">افتح الحاسبة ←</a>
+          </div>
+
+          <div class="card tool-card reveal">
+            <div>
+              <div class="card-icon">⏱️</div>
+              <h3>حاسبة صمود المرتب (Runway)</h3>
+              <p>اعرف فلوسك الحالية تكفيك كام شهر بناءً على مصاريفك الأساسية والطوارئ.</p>
+            </div>
+            <a href="/tools/salary-runway-calculator.html" class="tool-link">افتح الحاسبة ←</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pricing -->
+    <section id="pricing" class="section section-alt">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-tag">خطط مرنة وشفافة</span>
+          <h2>ابدأ مجاناً وارتقِ وقت ما تحتاج</h2>
+          <p>تقدر تجرّب السكمنص بكل هدوء وتفعل الباقة المناسبة لك في أي وقت من التطبيق أو عبر إنستاباي.</p>
+        </div>
+
+        <div class="grid-3">
+          <div class="pricing-card reveal">
+            <h3>البداية المجانية</h3>
+            <div class="price-num">0 ج.م</div>
+            <p style="color:var(--muted)">مناسبة لترتيب مصاريفك ومحافظك الأساسية</p>
+            <ul class="price-list">
+              <li>إدارة الحسابات والمحافظ الأساسية</li>
+              <li>تسجيل الدخل والمصروفات والتحويلات</li>
+              <li>متابعة أسعار الذهب والعملات</li>
+              <li>أمان وعزل كامل لبياناتك</li>
+            </ul>
+            <a href="https://play.google.com/store/apps/details?id=com.sakamans.app" class="btn btn-outline" target="_blank" rel="noopener">ابدأ الآن</a>
+          </div>
+
+          <div class="pricing-card featured reveal">
+            <span class="pricing-ribbon">الأكثر طلباً</span>
+            <h3>باقة PRO</h3>
+            <div class="price-num">اشتراك مرن</div>
+            <p style="color:var(--muted)">قوة كاملة لإدارة ثروتك والذكاء الاصطناعي</p>
+            <ul class="price-list">
+              <li>كل مميزات البداية المجانية</li>
+              <li>المستشار المالي بالذكاء الاصطناعي (AI)</li>
+              <li>قراءة رسائل البنوك تلقائياً</li>
+              <li>تقارير وتحليلات متقدمة وتصدير</li>
+              <li>دعم أولوية عبر البريد الرسمي</li>
+            </ul>
+            <a href="/billing.html" class="btn btn-gold">تفاصيل الاشتراك وتفعيل إنستاباي</a>
+          </div>
+
+          <div class="pricing-card reveal">
+            <h3>تفعيل سهل عبر إنستاباي</h3>
+            <div class="price-num">دقائق</div>
+            <p style="color:var(--muted)">لو حابب تفعّل اشتراكك مباشرة من مصر بدون كارت</p>
+            <ul class="price-list">
+              <li>تحويل فوري عبر InstaPay</li>
+              <li>تأكيد سريع من فريق الدعم</li>
+              <li>إدارة واضحة لتاريخ التجديد</li>
+              <li>دعم مباشر: billing@sakamans.com</li>
+            </ul>
+            <a href="/billing-easy.html" class="btn btn-teal">تفعيل عبر إنستاباي</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-tag">إجابات سريعة</span>
+          <h2>الأسئلة الشائعة</h2>
+        </div>
+
+        <div class="faq-list">
+          <div class="faq-item reveal">
+            <button type="button" class="faq-q">هل بياناتي المالية آمنة في السكمنص؟ <span class="faq-icon">+</span></button>
+            <div class="faq-a"><div class="faq-a-inner">نعم. كل بياناتك معزولة تماماً بمعرّف حسابك الشخصي (UID) على بنية Google Firebase بقواعد أمان صارمة، ومشفّرة أثناء النقل، ولا يتم بيعها أو مشاركتها مع أي معلنين. راجع <a href="/security.html" style="color:var(--gold-light);text-decoration:underline">صفحة الأمان</a> للتفاصيل.</div></div>
+          </div>
+
+          <div class="faq-item reveal">
+            <button type="button" class="faq-q">هل التطبيق بيطلب الباسورد البنكي أو OTP؟ <span class="faq-icon">+</span></button>
+            <div class="faq-a"><div class="faq-a-inner">إطلاقاً. السكمنص لا يطلب أي كلمات سر بنكية أو أرقام سرية أو رموز OTP نهائياً. قراءة رسائل البنوك تتم محلياً فقط لتصنيف المصاريف وتسهيل التسجيل.</div></div>
+          </div>
+
+          <div class="faq-item reveal">
+            <button type="button" class="faq-q">كيف أفعّل باقة PRO عبر إنستاباي؟ <span class="faq-icon">+</span></button>
+            <div class="faq-a"><div class="faq-a-inner">من خلال <a href="/billing-easy.html" style="color:var(--gold-light);text-decoration:underline">صفحة التفعيل عبر إنستاباي</a> أو <a href="/billing.html" style="color:var(--gold-light);text-decoration:underline">صفحة الاشتراكات</a>، تقدر تبعت طلب التفعيل مباشرة وفريقنا يفعّل حسابك بسرعة.</div></div>
+          </div>
+
+          <div class="faq-item reveal">
+            <button type="button" class="faq-q">هل أقدر أحذف حسابي وكل بياناتي نهائياً؟ <span class="faq-icon">+</span></button>
+            <div class="faq-a"><div class="faq-a-inner">بالتأكيد. تقدر تطلب حذف حسابك وكل بياناتك نهائياً في أي وقت من داخل التطبيق أو عبر <a href="/delete-account.html" style="color:var(--gold-light);text-decoration:underline">صفحة حذف الحساب</a>.</div></div>
+          </div>
+
+          <div class="faq-item reveal">
+            <button type="button" class="faq-q">إزاي أتواصل مع فريق السكمنص؟ <span class="faq-icon">+</span></button>
+            <div class="faq-a"><div class="faq-a-inner">راسلنا على بريدنا الرسمي <a href="mailto:support@sakamans.com" style="color:var(--gold-light);text-decoration:underline">support@sakamans.com</a> أو من خلال <a href="/contact.html" style="color:var(--gold-light);text-decoration:underline">صفحة التواصل</a>.</div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Final CTA -->
+    <section class="section" style="padding-top:24px">
+      <div class="container">
+        <div class="cta-banner reveal">
+          <h2>ابدأ ترتب فلوسك وثروتك صح من النهاردة</h2>
+          <p>حمّل السكمنص مجاناً على أندرويد واجمع كل محافظك، ذهبك، والتزاماتك في شاشة واحدة.</p>
+          <a href="https://play.google.com/store/apps/details?id=com.sakamans.app" class="btn btn-gold" target="_blank" rel="noopener">تحميل من Google Play</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
     <div class="container">
-      <h2 class="section-title">لماذا السكمنص؟</h2>
-      <p class="section-sub">صُمم خصيصاً ليناسب تفاصيل حياتك المالية اليومية</p>
-      <div class="cards-grid">
-        <article class="card">
-          <div class="card-icon">🤖</div>
-          <h3>المستشار المالي الاستباقي</h3>
-          <p>تحليل فوري بعد كل مصروف لنسبة السيولة المتبقية وتكرار الصرف مع شات ورسوم بيانية تفاعلية.</p>
-        </article>
-        <article class="card">
-          <div class="card-icon">📩</div>
-          <h3>التتبع التلقائي لرسائل البنوك</h3>
-          <p>يلتقط إشعارات ورسائل البنوك والمحافظ والكروت تلقائياً ويصنفها بدقة عالية.</p>
-        </article>
-        <article class="card">
-          <div class="card-icon">🎙️</div>
-          <h3>الإدخال الصوتي والجملة السريعة</h3>
-          <p>سجّل مصروفك بالعامية في ثوانٍ وسيتم استخراج المبلغ والفئة والمحفظة تلقائياً.</p>
-        </article>
-        <article class="card">
-          <div class="card-icon">📊</div>
-          <h3>تقارير PDF و Excel احترافية</h3>
-          <p>صدّر تقارير شهرية وسنوية بالعربية، واستورد معاملاتك من ملفات Excel و CSV بسهولة.</p>
-        </article>
-        <article class="card">
-          <div class="card-icon">🪙</div>
-          <h3>الثروة والذهب والعملات</h3>
-          <p>تقييم لحظي للذهب والفضة والعملات والشهادات والأسهم وحساب صافي الثروة الحقيقي.</p>
-        </article>
-        <article class="card">
-          <div class="card-icon">🔔</div>
-          <h3>تذكيرات الأقساط والجمعيات</h3>
-          <p>متابعة ذكية لمواعيد الأقساط، الجمعيات، والاشتراكات مع ويدجت للشاشة الرئيسية.</p>
-        </article>
+      <div class="footer-grid">
+        <div>
+          <a href="/" class="brand" style="margin-bottom:12px">
+            <span class="brand-mark-wrap"><img src="/assets/brand/sakamans-mark.png" alt="السكمنص" width="28" height="28" /></span>
+            <span>السكمنص</span>
+            <span class="brand-badge">PRO</span>
+          </a>
+          <p style="font-size:0.9rem;color:#94A3B8;max-width:340px">
+            مديرك المالي الشخصي الذكي — إدارة المحافظ، الذهب والعملات، الالتزامات، والمستشار المالي بالذكاء الاصطناعي.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>التطبيق</h4>
+          <a href="#features">المميزات</a>
+          <a href="#gallery">صور التطبيق</a>
+          <a href="/download.html">التحميل</a>
+          <a href="/billing.html">الاشتراكات</a>
+          <a href="/tools/">الأدوات المجانية</a>
+        </div>
+
+        <div class="footer-col">
+          <h4>القانونية والأمان</h4>
+          <a href="/privacy.html">سياسة الخصوصية</a>
+          <a href="/security.html">الأمان وحماية البيانات</a>
+          <a href="/terms.html">شروط الاستخدام</a>
+          <a href="/delete-account.html">حذف الحساب</a>
+        </div>
+
+        <div class="footer-col">
+          <h4>تواصل رسمي</h4>
+          <a href="mailto:support@sakamans.com">support@sakamans.com</a>
+          <a href="mailto:info@sakamans.com">info@sakamans.com</a>
+          <a href="mailto:billing@sakamans.com">billing@sakamans.com</a>
+          <a href="mailto:privacy@sakamans.com">privacy@sakamans.com</a>
+          <a href="/about.html">عن السكمنص</a>
+        </div>
       </div>
-    </div>
-  </section>
 
-  <section id="security" class="section section-alt">
-    <div class="container security-box">
-      <h2>أمانك وخصوصيتك أولاً</h2>
-      <p>
-        كل حساب معزول تماماً، مع إمكانية إخفاء الأرصدة بنقرة واحدة (وضع الخصوصية)، قفل بالبصمة عند الخمول، ونسخ احتياطي مشفر بتقنية AES-256.
-      </p>
-      <a href="privacy.html" class="link-gold">اقرأ سياسة الخصوصية كاملة ←</a>
-    </div>
-  </section>
-
-  <footer class="footer">
-    <div class="container footer-inner">
-      <p>© 2026 السكمنص (Sakamans) — جميع الحقوق محفوظة</p>
-      <div class="footer-links">
-        <a href="privacy.html">سياسة الخصوصية</a>
-        <a href="mailto:support@sakamans.com">تواصل معنا</a>
+      <div class="footer-bottom">
+        <span>© 2026 السكمنص (Sakamans) — جميع الحقوق محفوظة</span>
+        <span>sakamans.com</span>
       </div>
     </div>
   </footer>
+
+  <!-- Lightbox -->
+  <div class="lightbox" role="dialog" aria-modal="true" aria-label="معاينة الصورة">
+    <button type="button" class="lightbox-close" aria-label="إغلاق">✕</button>
+    <img src="" alt="" />
+  </div>
+
+  <script src="/script.js" defer></script>
 </body>
 </html>
