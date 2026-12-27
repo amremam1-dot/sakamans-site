@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>الوضع الميسر لتفعيل الاشتراك | تطبيق السكمنص</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@600;700;800;900&display=swap" rel="stylesheet" />
+  <style>
+    :root { --scale: 1; }
+    body { font-family: 'Cairo', sans-serif; background: #090e1a; color: #fff; font-size: calc(18px * var(--scale)); line-height: 1.8; margin: 0; }
+    .bar { background: #1e293b; border-bottom: 2px solid #334155; padding: 12px 18px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 10px; }
+    .btn-sz { background: #334155; color: #fff; border: 1px solid #475569; border-radius: 8px; padding: 6px 14px; font-weight: 800; cursor: pointer; }
+    .wrap { max-width: 780px; margin: 24px auto 70px; padding: 0 16px; }
+    .card { background: #141e33; border: 2px solid #2b3a55; border-radius: 18px; padding: 22px; margin-bottom: 18px; }
+    .btn { width: 100%; border: none; border-radius: 12px; padding: 15px; font-family: inherit; font-size: 1.05em; font-weight: 900; cursor: pointer; margin-top: 10px; }
+    .inp { width: 100%; box-sizing: border-box; padding: 13px; border-radius: 10px; border: 2px solid #334155; background: #0b1324; color: #fff; font-size: 1em; margin-top: 6px; }
+  </style>
+</head>
+<body>
+  <div class="bar">
+    <strong style="color:#fbbf24;">👓 الوضع الميسر لاشتراك السكمنص</strong>
+    <div style="display:flex; gap:8px; align-items:center;">
+      <button class="btn-sz" onclick="setScale(1.2)">تكبير الخط A+</button>
+      <button class="btn-sz" onclick="setScale(1)">عادي</button>
+      <a href="billing.html" style="color:#93c5fd; font-weight:800;">النسخة الكاملة</a>
+    </div>
+  </div>
+  <main class="wrap">
+    <div class="card">
+      <h2>١) عنوان التحويل عبر إنستاباي</h2>
+      <p style="font-size:1.2em; color:#fbbf24; font-weight:900;" dir="ltr">amremam@instapay</p>
+      <p>المستلم: <strong>Amr Mohamed</strong> • الباقات: PRO شهري <strong>49 ج.م</strong> | PRO سنوي <strong>399 ج.م</strong> | VIP سنوي <strong>799 ج.م</strong></p>
+      <button class="btn" style="background:#f59e0b; color:#090e1a;" onclick="navigator.clipboard.writeText('amremam@instapay'); alert('تم نسخ العنوان: amremam@instapay');">نسخ عنوان إنستاباي 📋</button>
+      <a href="ipn://S/amremam/instapay/1kWbWN" style="display:block; text-align:center; background:#7c3aed; color:#fff; padding:14px; border-radius:12px; text-decoration:none; font-weight:900; margin-top:10px;">فتح تطبيق InstaPay فوراً ⚡</a>
+    </div>
+    <div class="card">
+      <h2>٢) تفعيل الباقة فوراً أو عبر واتساب</h2>
+      <p>يمكنك تفعيل الاشتراك تلقائياً من <a href="billing.html" style="color:#34d399; font-weight:800;">صفحة التفعيل الفوري</a> أو إرسال صورة التحويل على واتساب:</p>
+      <a href="https://wa.me/201556934345" target="_blank" rel="noopener" style="display:block; text-align:center; background:#10b981; color:#052e16; padding:15px; border-radius:12px; text-decoration:none; font-weight:900;">💬 إرسال التحويل على واتساب الدعم (01556934345)</a>
+    </div>
+  </main>
+  <script>
+    function setScale(s) { document.documentElement.style.setProperty('--scale', s); }
+  </script>
+</body>
+</html>

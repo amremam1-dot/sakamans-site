@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>الاشتراك والدفع الفوري (InstaPay) | تطبيق السكمنص</title>
+  <meta name="description" content="اشترك أو جدد باقة السكمنص PRO و VIP عبر إنستاباي (InstaPay) مع تفعيل فوري بنظام الأمانة لمدة 48 ساعة." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <script src="https://www.gstatic.com/firebasejs/10.13.0/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.13.0/firebase-auth-compat.js"></script>
+  <style>
+    .bill-wrap { max-width: 920px; margin: 28px auto 72px; padding: 0 16px; }
+    .bill-hero { background: linear-gradient(135deg, #0B253C 0%, #123B5D 100%); color: #fff; border-radius: 22px; padding: 28px; border: 1px solid rgba(196,154,69,.4); margin-bottom: 22px; }
+    .bill-hero h1 { font-size: 1.7rem; font-weight: 900; margin-bottom: 8px; }
+    .bill-hero p { color: #cbd5e1; font-size: .95rem; }
+    .step-card { background: #fff; border: 1px solid var(--border); border-radius: 18px; padding: 22px; margin-bottom: 18px; box-shadow: 0 6px 20px rgba(11,37,60,.04); }
+    .step-head { display: flex; align-items: center; gap: 12px; margin-bottom: 14px; }
+    .step-num { width: 34px; height: 34px; border-radius: 50%; background: var(--navy); color: #fff; display: flex; align-items: center; justify-content: center; font-weight: 900; flex-shrink: 0; }
+    .plans-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(195px, 1fr)); gap: 12px; }
+    .plan-card { border: 2px solid var(--border); border-radius: 14px; padding: 14px; cursor: pointer; transition: .2s; background: #f8fafc; }
+    .plan-card.active { border-color: var(--teal); background: #ecfdf5; }
+    .plan-card h3 { font-size: 1rem; font-weight: 900; margin-bottom: 4px; }
+    .plan-price { font-size: 1.25rem; font-weight: 900; color: var(--teal); }
+    .ipa-box { background: linear-gradient(135deg, #3b0764, #5a1d96); color: #fff; border-radius: 16px; padding: 18px; }
+    .ipa-row { display: flex; align-items: center; justify-content: space-between; gap: 10px; background: rgba(0,0,0,.25); padding: 10px 14px; border-radius: 12px; margin: 10px 0; flex-wrap: wrap; }
+    .btn-ipn { display: block; text-align: center; background: #fbbf24; color: #0b253c; font-weight: 900; padding: 12px; border-radius: 12px; text-decoration: none; margin-top: 10px; }
+    .inp { width: 100%; padding: 11px 13px; border: 1px solid var(--border); border-radius: 10px; font-family: inherit; font-size: .95rem; margin-top: 6px; }
+    .btn-main { width: 100%; border: none; border-radius: 12px; padding: 14px; font-family: inherit; font-size: 1rem; font-weight: 900; cursor: pointer; background: var(--teal); color: #fff; margin-top: 12px; }
+    .btn-google { width: 100%; border: 1px solid var(--border); border-radius: 12px; padding: 12px; font-family: inherit; font-size: .95rem; font-weight: 800; cursor: pointer; background: #fff; color: var(--text); }
+    .btn-wa { display: block; text-align: center; margin-top: 10px; padding: 11px; border-radius: 12px; border: 1px solid #10b981; color: #065f46; text-decoration: none; font-weight: 800; background: #ecfdf5; }
+    .banner { padding: 11px 14px; border-radius: 10px; font-size: .9rem; margin-top: 10px; display: none; }
+    .banner.ok { display: block; background: #ecfdf5; border: 1px solid #10b981; color: #065f46; }
+    .banner.err { display: block; background: #fef2f2; border: 1px solid #ef4444; color: #991b1b; }
+  </style>
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-inner">
+      <div class="brand">
+        <span class="brand-badge">PRO</span>
+        <a href="index.html" class="brand-name" style="text-decoration:none;">السكمنص</a>
+      </div>
+      <nav class="nav-links">
+        <a href="index.html">الرئيسية</a>
+        <a href="billing-easy.html">الوضع الميسر 👓</a>
+        <a href="tools/">الأدوات المجانية</a>
+        <a href="security.html">الأمان</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="bill-wrap">
+    <section class="bill-hero">
+      <h1>باقات الاشتراك والدفع الفوري عبر إنستاباي (InstaPay) ⚡</h1>
+      <p>سجّل دخولك بحسابك في التطبيق، حوّل قيمة الباقة عبر إنستاباي، وفعّل باقتك فوراً لمدة 48 ساعة بنظام الأمانة.</p>
+      <div style="margin-top:12px;">
+        <a href="billing-easy.html" style="color:#fbbf24; font-weight:800; text-decoration:underline;">👓 تفضّل خطوات أكبر وأبسط؟ انتقل للوضع الميسر</a>
+      </div>
+    </section>
+
+    <section class="step-card">
+      <div class="step-head"><div class="step-num">1</div><div><h2 style="font-size:1.1rem;">ربط حسابك في التطبيق</h2></div></div>
+      <div id="loggedOutArea">
+        <button class="btn-google" onclick="signInGoogle()">🌐 الدخول السريع بحساب Google</button>
+        <div style="margin-top:12px; display:flex; gap:8px; flex-wrap:wrap;">
+          <input id="quickEmail" class="inp" style="flex:1; margin-top:0;" type="email" dir="ltr" placeholder="أو اكتب بريدك المسجل في التطبيق للتحقق السريع..." />
+          <button class="btn-main" style="width:auto; margin-top:0; padding:0 18px;" onclick="checkEmailQuick()">تحقق 🔍</button>
+        </div>
+      </div>
+      <div id="loggedInArea" style="display:none; padding:12px; border-radius:12px; background:#ecfdf5; border:1px solid #10b981;">
+        <strong id="accLabel">تم ربط الحساب</strong>
+        <button onclick="signOutAccount()" style="float:left; background:none; border:none; color:#991b1b; cursor:pointer; font-weight:700;">تغيير الحساب</button>
+      </div>
+      <div id="authStatusBanner" class="banner"></div>
+    </section>
+
+    <section class="step-card">
+      <div class="step-head"><div class="step-num">2</div><div><h2 style="font-size:1.1rem;">اختر الباقة</h2></div></div>
+      <div class="plans-grid">
+        <div class="plan-card" id="p_pro_m" onclick="pickPlan('pro','monthly',49)"><h3>PRO شهري</h3><div class="plan-price">49 ج.م</div></div>
+        <div class="plan-card active" id="p_pro_y" onclick="pickPlan('pro','annual',399)"><h3>PRO سنوي 🔥</h3><div class="plan-price">399 ج.م</div></div>
+        <div class="plan-card" id="p_vip_m" onclick="pickPlan('vip','monthly',99)"><h3>VIP شهري</h3><div class="plan-price">99 ج.م</div></div>
+        <div class="plan-card" id="p_vip_y" onclick="pickPlan('vip','annual',799)"><h3>VIP سنوي 👑</h3><div class="plan-price">799 ج.م</div></div>
+      </div>
+    </section>
+
+    <section class="step-card">
+      <div class="step-head"><div class="step-num">3</div><div><h2 style="font-size:1.1rem;">التحويل عبر إنستاباي</h2></div></div>
+      <div class="ipa-box">
+        <div>عنوان الدفع الرسمي (IPA):</div>
+        <div class="ipa-row">
+          <strong dir="ltr" style="font-size:1.15rem;">amremam@instapay</strong>
+          <button onclick="copyIpa()" style="background:#fff; color:#3b0764; border:none; border-radius:8px; padding:6px 12px; font-weight:800; cursor:pointer;">نسخ العنوان 📋</button>
+        </div>
+        <div>المستلم: <strong>Amr Mohamed</strong> • المطلوب: <strong id="reqAmtText" style="color:#fbbf24;">399 ج.م</strong></div>
+        <a class="btn-ipn" href="ipn://S/amremam/instapay/1kWbWN">فتح تطبيق InstaPay والتحويل فوراً ⚡</a>
+      </div>
+    </section>
+
+    <section class="step-card">
+      <div class="step-head"><div class="step-num">4</div><div><h2 style="font-size:1.1rem;">تفعيل الاشتراك الفوري (مهلة 48 ساعة)</h2></div></div>
+      <label style="font-size:.9rem; font-weight:700;">رقم الهاتف / الواتساب المحوّل منه *</label>
+      <input id="payerPhone" class="inp" type="tel" dir="ltr" placeholder="010XXXXXXXX" />
+      <label style="font-size:.9rem; font-weight:700; display:block; margin-top:10px;">اسم المحوّل (اختياري)</label>
+      <input id="payerName" class="inp" type="text" placeholder="مثال: عمرو محمد" />
+      <button id="btnSubmit" class="btn-main" onclick="submitInstaPay()">⚡ تفعيل الباقة تلقائياً الآن في النظام</button>
+      <a class="btn-wa" href="https://wa.me/201556934345" target="_blank" rel="noopener">💬 أو تأكيد التحويل عبر WhatsApp مع الدعم الفني</a>
+      <div id="submitBanner" class="banner"></div>
+    </section>
+  </main>
+
+  <script>
+    firebase.initializeApp({
+      apiKey: "AIzaSyBFjDRK2LX3sJnbDGhaZARbnQ0zQ18ZESc",
+      authDomain: "mahfazti-app-eg.firebaseapp.com",
+      projectId: "mahfazti-app-eg"
+    });
+    const ENDPOINT = "https://us-central1-mahfazti-app-eg.cloudfunctions.net/instapaySubscriptionRequest";
+    let sel = { plan: 'pro', billingCycle: 'annual', amountEgp: 399 };
+    let verifiedEmail = '';
+
+    firebase.auth().onAuthStateChanged((u) => {
+      if (u && !u.isAnonymous) {
+        verifiedEmail = u.email || '';
+        document.getElementById('loggedOutArea').style.display = 'none';
+        document.getElementById('loggedInArea').style.display = 'block';
+        document.getElementById('accLabel').textContent = '✓ متصل: ' + (u.displayName || u.email);
+      } else {
+        document.getElementById('loggedOutArea').style.display = 'block';
+        document.getElementById('loggedInArea').style.display = 'none';
+      }
+    });
+
+    function signInGoogle() {
+      const p = new firebase.auth.GoogleAuthProvider();
+      firebase.auth().signInWithPopup(p).catch((e) => showBanner('authStatusBanner', e.message, true));
+    }
+    function signOutAccount() {
+      verifiedEmail = '';
+      firebase.auth().signOut();
+    }
+    async function checkEmailQuick() {
+      const em = document.getElementById('quickEmail').value.trim();
+      if (!em) return;
+      try {
+        const res = await fetch(ENDPOINT + '?email=' + encodeURIComponent(em));
+        const d = await res.json();
+        if (d.exists) {
+          verifiedEmail = em;
+          showBanner('authStatusBanner', '✓ تم العثور على حسابك (' + d.email + ') — الباقة الحالية: ' + d.plan.toUpperCase(), false);
+        } else {
+          showBanner('authStatusBanner', 'لم يتم العثور على حساب بهذا البريد. تأكد من البريد المسجل في التطبيق.', true);
+        }
+      } catch {
+        showBanner('authStatusBanner', 'تعذر التحقق من البريد حالياً.', true);
+      }
+    }
+    function pickPlan(plan, cycle, amt) {
+      sel = { plan, billingCycle: cycle, amountEgp: amt };
+      document.querySelectorAll('.plan-card').forEach((el) => el.classList.remove('active'));
+      const id = 'p_' + plan + '_' + (cycle === 'annual' ? 'y' : 'm');
+      document.getElementById(id).classList.add('active');
+      document.getElementById('reqAmtText').textContent = amt + ' ج.م';
+    }
+    function copyIpa() {
+      navigator.clipboard.writeText('amremam@instapay');
+      showBanner('submitBanner', '✓ تم نسخ عنوان إنستاباي (amremam@instapay)', false);
+    }
+    async function submitInstaPay() {
+      const phone = document.getElementById('payerPhone').value.trim();
+      const name = document.getElementById('payerName').value.trim();
+      const user = firebase.auth().currentUser;
+      if (!user && !verifiedEmail) {
+        return showBanner('submitBanner', 'يرجى تسجيل الدخول بحساب Google أو التحقق ببريدك أولاً في الخطوة 1.', true);
+      }
+      if (phone.length < 8) {
+        return showBanner('submitBanner', 'يرجى كتابة رقم الهاتف / الواتساب المستخدم في التحويل.', true);
+      }
+      const btn = document.getElementById('btnSubmit');
+      btn.disabled = true;
+      try {
+        const headers = { 'Content-Type': 'application/json' };
+        if (user) headers.Authorization = 'Bearer ' + await user.getIdToken();
+        const res = await fetch(ENDPOINT, {
+          method: 'POST',
+          headers,
+          body: JSON.stringify({
+            orderRef: '#SKM-IPN-' + String(Date.now()).slice(-6),
+            userId: user ? user.uid : '',
+            userEmail: user ? user.email : verifiedEmail,
+            payerPhone: phone,
+            payerName: name,
+            plan: sel.plan,
+            billingCycle: sel.billingCycle,
+            amountEgp: sel.amountEgp,
+            source: 'WEBSITE_BILLING'
+          })
+        });
+        const d = await res.json();
+        showBanner('submitBanner', d.messageAr || d.error || 'تم تسجيل الطلب', !d.ok);
+      } catch {
+        showBanner('submitBanner', 'تعذر الاتصال بالسيرفر، حاول مرة أخرى.', true);
+      } finally {
+        btn.disabled = false;
+      }
+    }
+    function showBanner(id, msg, isErr) {
+      const el = document.getElementById(id);
+      el.className = 'banner ' + (isErr ? 'err' : 'ok');
+      el.textContent = msg;
+    }
+  </script>
+</body>
+</html>

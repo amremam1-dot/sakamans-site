@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>حاسبة عوائد الشهادات البنكية | السكمنص</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../styles.css" />
+</head>
+<body>
+  <header class="navbar"><div class="container nav-inner"><div class="brand"><span class="brand-badge">PRO</span><a href="../index.html" class="brand-name" style="text-decoration:none;">السكمنص</a></div><nav class="nav-links"><a href="index.html">كل الحاسبات</a><a href="../billing.html">اشترك الآن</a></nav></div></header>
+  <main class="container" style="padding:36px 0 70px; max-width:680px;">
+    <div class="card">
+      <h1>🏦 حاسبة عوائد الشهادات البنكية</h1>
+      <label style="display:block; margin-top:12px;">مبلغ الشهادة (ج.م)</label><input id="amt" type="number" value="100000" style="width:100%; padding:10px; border-radius:8px; border:1px solid var(--border);" />
+      <label style="display:block; margin-top:10px;">نسبة العائد السنوي (%)</label><input id="rate" type="number" value="23.5" style="width:100%; padding:10px; border-radius:8px; border:1px solid var(--border);" />
+      <button onclick="calc()" class="btn-primary" style="width:100%; margin-top:14px; border:none; cursor:pointer;">احسب العائد</button>
+      <div id="out" style="margin-top:14px; font-weight:900; font-size:1.1rem; color:var(--teal);"></div>
+    </div>
+  </main>
+  <script>function calc(){var a=+document.getElementById('amt').value||0,r=+document.getElementById('rate').value||0;var yr=a*(r/100);document.getElementById('out').innerHTML='العائد الشهري: '+(yr/12).toFixed(0)+' ج.م | السنوي: '+yr.toFixed(0)+' ج.م';}</script>
+</body>
+</html>

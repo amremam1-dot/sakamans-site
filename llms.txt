@@ -1,0 +1,12 @@
+# Sakamans (السكمنص)
+> Personal wealth, bank SMS tracking, gold & FX valuation, installments, gamiyat, and AI CFO assistant for Egypt.
+
+## Key Pages
+- Home (AR): /index.html
+- Home (EN): /en/index.html
+- InstaPay Instant Billing: /billing.html
+- Senior-Friendly Billing: /billing-easy.html
+- Free Financial Calculators: /tools/
+- Security Architecture: /security.html
+- Privacy Policy: /privacy.html
+- Account Deletion: /delete-account.html

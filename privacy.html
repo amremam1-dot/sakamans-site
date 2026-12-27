@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>سياسة الخصوصية — السكمنص | Privacy Policy — Sakamans</title>
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+    .policy-card {
+      max-width: 860px;
+      background: #fff;
+      padding: 32px;
+      border-radius: 20px;
+      border: 1px solid #E4E9F0;
+      box-shadow: 0 10px 30px rgba(13, 33, 54, 0.06);
+    }
+    .policy-card h1 {
+      color: #0D2136;
+      margin-bottom: 6px;
+      font-size: 1.7rem;
+    }
+    .policy-meta {
+      color: #64748B;
+      font-size: 0.9rem;
+      margin-bottom: 22px;
+      padding-bottom: 14px;
+      border-bottom: 2px solid #E3B64B;
+    }
+    .policy-card h2 {
+      color: #0D2136;
+      font-size: 1.12rem;
+      margin: 22px 0 8px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .policy-card h2::before {
+      content: "";
+      width: 6px;
+      height: 18px;
+      border-radius: 3px;
+      background: #E3B64B;
+      display: inline-block;
+    }
+    .policy-card p, .policy-card li {
+      color: #334155;
+      line-height: 1.8;
+      font-size: 0.96rem;
+    }
+    .policy-card ul {
+      padding-right: 20px;
+      margin: 6px 0 12px;
+    }
+    .en-box {
+      direction: ltr;
+      text-align: left;
+      margin-top: 28px;
+      padding-top: 22px;
+      border-top: 1px dashed #CBD5E1;
+    }
+    .en-box h2::before { display: none; }
+    .en-box ul { padding-right: 0; padding-left: 20px; }
+    .contact-pill {
+      display: inline-block;
+      margin-top: 8px;
+      padding: 8px 16px;
+      border-radius: 10px;
+      background: #0D2136;
+      color: #E3B64B;
+      text-decoration: none;
+      font-weight: 700;
+    }
+  </style>
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand-name" style="text-decoration:none; color:#0D2136;">السكمنص</a>
+      <a href="index.html" class="btn-nav" style="text-decoration:none;">العودة للرئيسية</a>
+    </div>
+  </header>
+  <main class="section">
+    <div class="container policy-card">
+      <h1>سياسة الخصوصية لتطبيق السكمنص</h1>
+      <div class="policy-meta">آخر تحديث: ديسمبر 2026 &nbsp;|&nbsp; التطبيق: السكمنص (Sakamans)</div>
+
+      <p>نحترم خصوصيتك الكاملة ونلتزم بحماية بياناتك الشخصية والمالية. توضّح هذه السياسة كيف يجمع تطبيق <strong>السكمنص</strong> البيانات ويستخدمها ويحميها، بما يتوافق مع متطلبات Google Play.</p>
+
+      <h2>1. البيانات المالية والحسابية</h2>
+      <p>يتم ربط بياناتك المالية (المحافظ، المعاملات، الأصول، الالتزامات، والضمانات) بمعرّف حسابك الشخصي (Firebase UID) ومعزولة تماماً عبر قواعد أمان <strong>Firebase Firestore</strong> الصارمة، بحيث لا يمكن لأي مستخدم آخر الوصول إليها.</p>
+
+      <h2>2. إذن رسائل البنوك (SMS) وإشعارات التطبيقات</h2>
+      <ul>
+        <li>يُستخدم إذنا <code>RECEIVE_SMS</code> و<code>READ_SMS</code> وخدمة قراءة الإشعارات حصرياً على جهازك لاستخراج رسائل وإشعارات الخصم والإيداع البنكية وتسجيل معاملاتك تلقائياً.</li>
+        <li>لا يتم بيع أو مشاركة محتوى رسائلك أو إشعاراتك مع أي طرف ثالث أو شبكات إعلانية.</li>
+      </ul>
+
+      <h2>3. الموقع الجغرافي (Location / GPS)</h2>
+      <ul>
+        <li>يُطلب إذن الموقع (<code>ACCESS_FINE_LOCATION</code> / <code>ACCESS_COARSE_LOCATION</code>) <strong>بشكل اختياري وفقط عند دخولك بند «أماكني» وضغطك على زر تحديد الموقع</strong>.</li>
+        <li>لا يقوم التطبيق بتتبع موقعك في الخلفية مطلقاً، ولا يرسل إحداثياتك لأي جهة إعلانية أو طرف ثالث.</li>
+      </ul>
+
+      <h2>4. الكاميرا والصور والمستندات (Firebase Storage)</h2>
+      <ul>
+        <li>يُستخدم إذن الكاميرا (<code>CAMERA</code>) ومنتقي الصور/المستندات (Android Photo Picker) فقط عندما يختار المستخدم إرفاق صور الإيصالات للمصروفات (حتى 5 صور — ميزة VIP) أو مستندات وصور الضمانات (صور وملفات PDF).</li>
+        <li>تُحفظ المرفقات بشكل مشفّر أثناء النقل وداخل مجلد معزول خاص بحسابك فقط على <strong>Firebase Storage</strong> (<code>users/{uid}/...</code>) بقواعد أمان تمنع وصول أي شخص غيرك وبحد أقصى 10 ميجابايت للملف.</li>
+      </ul>
+
+      <h2>5. الميكروفون والبصمة الحيوية</h2>
+      <ul>
+        <li><strong>الميكروفون (<code>RECORD_AUDIO</code>):</strong> اختياري، ويُستخدم فقط عند تشغيل الإدخال الصوتي السريع لتسجيل معاملة.</li>
+        <li><strong>البصمة (<code>USE_BIOMETRIC</code>):</strong> يتم التحقق محلياً عبر نظام أندرويد فقط ولا تغادر بيانات بصمتك جهازك أبداً.</li>
+      </ul>
+
+      <h2>6. النسخ الاحتياطي في الخلفية والمشاركة</h2>
+      <p>يمكنك استثناء التطبيق من تحسين البطارية (<code>REQUEST_IGNORE_BATTERY_OPTIMIZATIONS</code>) لضمان عمل الالتقاط التلقائي وتذكيرات الالتزامات في الوقت المحدد. لا نبيع بياناتك لأي جهة خارجية.</p>
+
+      <h2>7. حذف البيانات وتصديرها والتواصل معنا</h2>
+      <p>يمكنك تصدير نسخة مشفرة (AES-256) أو مسح حسابك وكافة بياناتك ومرفقاتك في أي وقت من شاشة الإعدادات أو عبر صفحة <a href="delete-account.html" style="color:#0D2136; font-weight:700;">حذف الحساب والبيانات</a>.</p>
+      <a class="contact-pill" href="mailto:privacy@sakamans.com">privacy@sakamans.com</a>
+
+      <div class="en-box">
+        <h2 style="margin-top:0;">Privacy Policy Summary (English)</h2>
+        <p><strong>Sakamans</strong> isolates all personal finance data (wallets, transactions, assets, commitments, warranties) per user UID using strict <strong>Firebase Firestore</strong> and <strong>Firebase Storage</strong> security rules. Data is encrypted in transit and never sold or shared with advertisers.</p>
+        <ul>
+          <li><strong>SMS &amp; Notification Access:</strong> Used strictly to auto-detect bank/wallet transaction alerts and log them for the user. Never shared with third parties.</li>
+          <li><strong>Location (Optional, Foreground Only):</strong> Requested only when tapping the GPS pin button inside "My Places". Never tracked in the background.</li>
+          <li><strong>Camera, Photos &amp; PDFs (Optional):</strong> Used only when attaching receipt photos (up to 5 per expense, VIP) or warranty documents/photos. Stored privately under <code>users/{uid}/...</code> on Firebase Storage (max 10 MB, images/PDF only).</li>
+          <li><strong>Microphone &amp; Biometrics (Optional):</strong> Microphone is used only during voice quick entry; biometrics are verified locally by the OS and never leave your device.</li>
+          <li><strong>Account &amp; Data Deletion:</strong> Users can export (AES-256) or delete their account and all stored data anytime in Settings or via <a href="delete-account.html" style="color:#0D2136; font-weight:700;">delete-account.html</a>.</li>
+        </ul>
+      </div>
+    </div>
+  </main>
+</body>
+</html>
