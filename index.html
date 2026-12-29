@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="ar" dir="rtl">
+<html lang="ar" dir="rtl" data-theme="dark">
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -8,7 +8,7 @@
   <meta name="keywords" content="السكمنص, Sakamans, تطبيق ادارة المصاريف, إدارة الثروة الشخصية, حساب الذهب, متابعة الدولار, محفظتي, المستشار المالي الذكي, تتبع الأقساط والالتزامات" />
   <meta name="application-name" content="السكمنص" />
   <meta name="apple-mobile-web-app-title" content="السكمنص" />
-  <meta name="theme-color" content="#0B253C" />
+  <meta name="theme-color" content="#0D2136" />
   <link rel="canonical" href="https://sakamans.com/" />
   <link rel="alternate" hreflang="ar" href="https://sakamans.com/" />
   <link rel="alternate" hreflang="en" href="https://sakamans.com/en/" />
@@ -151,11 +151,11 @@
       </div>
 
       <div class="hero-visual">
-        <div class="floating-chip chip-top">📈 صافي الثروة والسيولة الفورية</div>
+        <div class="floating-chip chip-top"><span class="chip-dot"></span> صافي الثروة والسيولة الفورية</div>
         <div class="phone-frame">
           <img src="/assets/screenshots/01_home.jpg" alt="واجهة تطبيق السكمنص الرئيسية" width="330" height="715" fetchpriority="high" />
         </div>
-        <div class="floating-chip chip-bottom">🤖 مستشار مالي بالذكاء الاصطناعي</div>
+        <div class="floating-chip chip-bottom"><span class="chip-dot income"></span> مستشار مالي بالذكاء الاصطناعي</div>
       </div>
     </section>
 
@@ -189,8 +189,10 @@
         </div>
 
         <div class="grid-3">
-          <article class="card reveal">
-            <div class="card-icon">💳</div>
+          <article class="card card-accent accent-bank reveal">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="2"/><line x1="2" y1="10" x2="22" y2="10"/></svg>
+            </div>
             <h3>السيولة الحقيقية والثروة بدون ازدواجية</h3>
             <p>اجمع البنوك، الكاش، المحافظ، وكروت الائتمان (<code>full / due</code>) مع خصم احتياطي الطوارئ وحساب صافي المتاح، وأقساط الكروت التلقائية بدون احتساب المصروف مرتين.</p>
             <div class="pillar-chips">
@@ -200,8 +202,10 @@
             </div>
           </article>
 
-          <article class="card reveal">
-            <div class="card-icon teal">🤖</div>
+          <article class="card card-accent accent-navy reveal">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a4 4 0 0 1 4 4v2a4 4 0 0 1-8 0V6a4 4 0 0 1 4-4z"/><path d="M6 21v-2a4 4 0 0 1 4-4h4a4 4 0 0 1 4 4v2"/><circle cx="19" cy="6" r="2"/></svg>
+            </div>
             <h3>مستشار مالي ذكي (Sakamans AI CFO)</h3>
             <p>اسأل بالعربي أو سجّل مصروفك بالصوت أو الشات — اختار أسلوب المستشار (<strong>متوازن</strong>، <strong>محلل CFO</strong>، أو <strong>حازم</strong>) ومع باقة VIP بيحتفظ بذاكرة CFO دائمة لأهدافك.</p>
             <div class="pillar-chips">
@@ -211,8 +215,10 @@
             </div>
           </article>
 
-          <article class="card reveal">
-            <div class="card-icon">🪙</div>
+          <article class="card card-accent accent-gold reveal">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/><polyline points="17 6 23 6 23 12"/></svg>
+            </div>
             <h3>الاستثمارات والذهب والعملات وBinance</h3>
             <p>تابع السبائك وعيار 21/24، الشهادات البنكية وعائدها الشهري، الأسهم، والعملات، مع ربط <strong>Binance</strong> لحظياً، ومحاكي صدمات السوق وتسييل الذهب والتعدين.</p>
             <div class="pillar-chips">
@@ -222,19 +228,23 @@
             </div>
           </article>
 
-          <article class="card reveal">
-            <div class="card-icon teal">📩</div>
+          <article class="card card-accent accent-cash reveal">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+            </div>
             <h3>أتمتة رسائل البنوك (SMS Hub)</h3>
             <p>حّول رسائل البنوك المصرية (CIB، الأهلي، مصر، QNB، فودافون كاش، إنستاباي) لمعاملات مصنّفة تلقائياً مع قواعد تصنيف مخصصة — بدون أي باسورد بنكي أو OTP.</p>
             <div class="pillar-chips">
-              <span class="pillar-chip">15 SMS مجاناً/شهر</span>
+              <span class="pillar-chip">20 SMS مجاناً/شهر</span>
               <span class="pillar-chip">بلا حدود في PRO</span>
               <span class="pillar-chip">قراءة محلية آمنة</span>
             </div>
           </article>
 
-          <article class="card reveal">
-            <div class="card-icon">📅</div>
+          <article class="card card-accent accent-warn reveal">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+            </div>
             <h3>الالتزامات، الجمعيات، السيارة والضمانات</h3>
             <p>أقساط بسيطة أو بزيادة سنوية، جمعيات بأدوار القبض، مصاريف ووقود وصيانة السيارة، ضمانات الأجهزة، السندات، الهدايا، ومشاريع P&amp;L وميزانية البيت المشتركة.</p>
             <div class="pillar-chips">
@@ -244,8 +254,10 @@
             </div>
           </article>
 
-          <article class="card reveal">
-            <div class="card-icon teal">🛡️</div>
+          <article class="card card-accent accent-credit reveal">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            </div>
             <h3>تقارير، نسخ مشفّر، وخزنة سرية</h3>
             <p>تصدير <strong>PDF / Excel / CSV</strong>، نسخ احتياطي تلقائي على <strong>Google Drive</strong> بتشفير <strong>AES-256</strong>، سلة محذوفات، قفل المزايا، وخزنة كلمات المرور والورثة (Guardian Vault) في VIP.</p>
             <div class="pillar-chips">
@@ -314,27 +326,33 @@
         </div>
 
         <div class="grid-3">
-          <div class="card tool-card reveal">
+          <div class="card card-accent accent-bank tool-card reveal">
             <div>
-              <div class="card-icon">🏦</div>
+              <div class="card-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18"/><path d="M3 10h18"/><path d="M5 6l7-3 7 3"/><path d="M4 10v11"/><path d="M20 10v11"/><path d="M8 14v3"/><path d="M12 14v3"/><path d="M16 14v3"/></svg>
+              </div>
               <h3>حاسبة الشهادات البنكية</h3>
               <p>احسب العائد الشهري والسنوي لشهادات الادخار وقارن بين نسب الفائدة ودوريات الصرف بدقة.</p>
             </div>
             <a href="/tools/bank-certificate-calculator.html" class="tool-link">افتح الحاسبة ←</a>
           </div>
 
-          <div class="card tool-card reveal">
+          <div class="card card-accent accent-gold tool-card reveal">
             <div>
-              <div class="card-icon teal">🥇</div>
+              <div class="card-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v10"/><path d="M9.5 9.5a2.5 2.5 0 0 1 5 0c0 2.5-5 2.5-5 5a2.5 2.5 0 0 0 5 0"/></svg>
+              </div>
               <h3>حاسبة تسييل الذهب</h3>
               <p>اعرف صافي قيمة بيع ذهبك بعد حساب العيار والمصنعية وفروق الأسعار قبل ما تنزل الصاغة.</p>
             </div>
             <a href="/tools/gold-liquidation-calculator.html" class="tool-link">افتح الحاسبة ←</a>
           </div>
 
-          <div class="card tool-card reveal">
+          <div class="card card-accent accent-cash tool-card reveal">
             <div>
-              <div class="card-icon">⏱️</div>
+              <div class="card-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+              </div>
               <h3>حاسبة صمود المرتب (Runway)</h3>
               <p>اعرف فلوسك الحالية تكفيك كام شهر بناءً على مصاريفك الأساسية والطوارئ.</p>
             </div>
@@ -363,15 +381,15 @@
 
         <div class="grid-3">
           <!-- Free -->
-          <div class="pricing-card reveal">
+          <div class="pricing-card tier-free reveal">
             <h3>المجانية (Free)</h3>
             <div class="price-num">0 ج.م</div>
             <p style="color:var(--muted)">مناسبة للبداية وترتيب أساسياتك اليومية</p>
             <ul class="price-list">
-              <li>حسابان (2 Wallets) + كارت ائتمان واحد</li>
+              <li>3 حسابات (كاش + بنك + محفظة) + كارت ائتمان</li>
               <li>أصلان (2 Assets) + مشروع واحد</li>
               <li>جمعية واحدة + قسطان + 5 سجلات سيارة</li>
-              <li>15 رسالة SMS تلقائية شهرياً</li>
+              <li>20 رسالة SMS تلقائية شهرياً</li>
               <li>5 رسائل AI + 2 صوت/OCR يومياً</li>
               <li>لا تُحذف بياناتك القديمة أبداً</li>
             </ul>
@@ -396,18 +414,18 @@
           </div>
 
           <!-- VIP -->
-          <div class="pricing-card reveal">
-            <span class="pricing-ribbon" style="background:linear-gradient(135deg,#10B981,#087F6E);color:#fff">الأقوى للثروة</span>
-            <h3>باقة VIP 👑</h3>
+          <div class="pricing-card tier-vip reveal">
+            <span class="pricing-ribbon ribbon-navy">الأقوى للعائلة والثروة</span>
+            <h3>باقة VIP</h3>
             <div class="price-num" data-price-annual="1,199 ج.م / سنة" data-price-monthly="149 ج.م / شهر">1,199 ج.م / سنة</div>
-            <p style="color:var(--muted)" data-note-annual="≈ 100 ج.م/شهرياً (وفّر 33%) • خصم فرق السعر من PRO" data-note-monthly="تُجدد شهرياً • خصم فرق السعر عند الترقية من PRO">≈ 100 ج.م/شهرياً (وفّر 33%) • خصم فرق السعر من PRO</p>
+            <p style="color:var(--muted)" data-note-annual="≈ 100 ج.م/شهرياً (≈ 50 ج.م للفرد في باقة البيت) • خصم فرق السعر من PRO" data-note-monthly="تُجدد شهرياً • تشمل ميزانية البيت لشخصين+ وخصم فرق السعر من PRO">≈ 100 ج.م/شهرياً (≈ 50 ج.م للفرد في باقة البيت) • خصم فرق السعر من PRO</p>
             <ul class="price-list">
               <li>كل مزايا باقة PRO بالكامل</li>
+              <li>ميزانية البيت المشتركة لشخصين+ في اشتراك واحد</li>
               <li>200 رسالة AI + 100 صوت/OCR يومياً</li>
               <li>ربط Binance + محاكي السوق وتسييل الذهب</li>
-              <li>التعدين + العُهد + مشاريع P&amp;L + ميزانية البيت</li>
-              <li>الخزنة السرية (Password &amp; Guardian Vault)</li>
-              <li>External API + ذاكرة CFO + أولوية الدعم</li>
+              <li>التعدين + العُهد + مشاريع P&amp;L</li>
+              <li>الخزنة السرية (Password &amp; Guardian Vault) + API وذاكرة CFO</li>
             </ul>
             <a href="/billing.html" class="btn btn-teal">تفعيل VIP الآن</a>
           </div>
@@ -429,11 +447,11 @@
               </tr>
             </thead>
             <tbody>
-              <tr><td>الحسابات والمحافظ (Wallets)</td><td>2</td><td>غير محدود</td><td>غير محدود</td></tr>
+              <tr><td>الحسابات والمحافظ (Wallets)</td><td>3</td><td>غير محدود</td><td>غير محدود</td></tr>
               <tr><td>كروت الائتمان (Credit Cards)</td><td>1</td><td>غير محدود</td><td>غير محدود</td></tr>
               <tr><td>الأصول (Assets)</td><td>2</td><td>غير محدود</td><td>غير محدود</td></tr>
               <tr><td>الأقساط والجمعيات</td><td>2 قسط / 1 جمعية</td><td>غير محدود</td><td>غير محدود</td></tr>
-              <tr><td>قراءة رسائل البنوك (SMS)</td><td>15 / شهر</td><td>غير محدود + قواعد مخصصة</td><td>غير محدود + قواعد مخصصة</td></tr>
+              <tr><td>قراءة رسائل البنوك (SMS)</td><td>20 / شهر</td><td>غير محدود + قواعد مخصصة</td><td>غير محدود + قواعد مخصصة</td></tr>
               <tr><td>المستشار المالي الذكي (AI Chat)</td><td>5 / يوم</td><td>40 / يوم</td><td>200 / يوم + ذاكرة CFO</td></tr>
               <tr><td>الإدخال الصوتي ومسح الفواتير (Voice/OCR)</td><td>2 / يوم</td><td>25 / يوم</td><td>100 / يوم</td></tr>
               <tr><td>تصدير PDF / Excel / CSV</td><td class="dash">—</td><td class="chk">✓</td><td class="chk">✓</td></tr>

@@ -17,6 +17,14 @@
       <button onclick="calc()" class="btn-primary" style="width:100%; margin-top:14px; border:none; cursor:pointer;">احسب صافي التصفية</button>
       <div id="out" style="margin-top:14px; font-weight:900; font-size:1.15rem; color:var(--teal);"></div>
     </div>
+    <div class="card" style="margin-top:18px; border:1px solid var(--border-gold); background:linear-gradient(135deg, var(--navy-deep), var(--navy-mid)); color:#fff;">
+      <h3 style="margin-bottom:6px;">📲 احفظ حساباتك وتابع ذهبك لحظياً على السكمنص</h3>
+      <p style="font-size:.92rem; opacity:.9; margin-bottom:12px;">تابع أسعار الصاغة 18/21/24 وصافي تسييل محفظتك يومياً مع محاكي صدمات السوق.</p>
+      <div style="display:flex; gap:10px; flex-wrap:wrap;">
+        <a href="../download.html" class="btn btn-gold" style="text-decoration:none;">تحميل التطبيق مجاناً</a>
+        <a href="../billing.html" class="btn btn-outline" style="text-decoration:none; color:#fff; border-color:rgba(255,255,255,.35);">تعرّف على الباقات</a>
+      </div>
+    </div>
   </main>
   <script>function calc(){var g=+document.getElementById('g').value||0,p=+document.getElementById('p').value||0,cb=+document.getElementById('cb').value||0;var val=g*(p+cb);document.getElementById('out').textContent='القيمة الصافية للتسييل: '+val.toLocaleString()+' ج.م';}</script>
 </body>

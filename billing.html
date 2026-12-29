@@ -16,12 +16,12 @@
   <script src="https://www.gstatic.com/firebasejs/10.13.0/firebase-auth-compat.js"></script>
   <style>
     .bill-wrap { max-width: 920px; margin: 28px auto 72px; padding: 0 16px; }
-    .bill-hero { background: linear-gradient(135deg, var(--navy-deep) 0%, var(--navy-mid) 65%, var(--teal) 100%); color: #fff; border-radius: 22px; padding: 28px; border: 1px solid var(--border-gold); margin-bottom: 22px; box-shadow: var(--shadow-md); }
+    .bill-hero { background: var(--sk-grad-hero); color: #fff; border-radius: 20px; padding: 28px; border: 1px solid var(--border-gold); margin-bottom: 22px; box-shadow: var(--shadow-2); }
     .bill-hero h1 { font-size: 1.7rem; font-weight: 900; margin-bottom: 8px; }
     .bill-hero p { color: rgba(248,250,252,.88); font-size: .95rem; }
     .step-card { background: var(--card); border: 1px solid var(--border); border-radius: 18px; padding: 22px; margin-bottom: 18px; box-shadow: var(--shadow-sm); color: var(--text); }
     .step-head { display: flex; align-items: center; gap: 12px; margin-bottom: 14px; }
-    .step-num { width: 34px; height: 34px; border-radius: 50%; background: linear-gradient(135deg, var(--gold-light), var(--gold)); color: #071421; display: flex; align-items: center; justify-content: center; font-weight: 900; flex-shrink: 0; }
+    .step-num { width: 34px; height: 34px; border-radius: 50%; background: var(--sk-grad-gold); color: #081625; display: flex; align-items: center; justify-content: center; font-weight: 800; flex-shrink: 0; }
     .plans-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(195px, 1fr)); gap: 12px; }
     .plan-card { border: 2px solid var(--border); border-radius: 14px; padding: 14px; cursor: pointer; transition: .2s; background: var(--card-subtle); color: var(--text); }
     .plan-card:hover { border-color: var(--border-gold); transform: translateY(-2px); }
@@ -29,12 +29,12 @@
     .plan-card h3 { font-size: 1rem; font-weight: 900; margin-bottom: 4px; color: var(--text); }
     .plan-price { font-size: 1.25rem; font-weight: 900; color: var(--teal-light); }
     html.light-theme .plan-price { color: var(--teal); }
-    .ipa-box { background: linear-gradient(135deg, #2e1065, #5b21b6); color: #fff; border-radius: 16px; padding: 18px; border: 1px solid rgba(226,190,111,.35); }
+    .ipa-box { background: var(--sk-grad-hero); color: #fff; border-radius: 16px; padding: 18px; border: 1px solid var(--border-gold); }
     .ipa-row { display: flex; align-items: center; justify-content: space-between; gap: 10px; background: rgba(0,0,0,.32); padding: 10px 14px; border-radius: 12px; margin: 10px 0; flex-wrap: wrap; }
-    .btn-ipn { display: block; text-align: center; background: linear-gradient(135deg, var(--gold-light), var(--gold)); color: #071421; font-weight: 900; padding: 12px; border-radius: 12px; text-decoration: none; margin-top: 10px; }
+    .btn-ipn { display: block; text-align: center; background: var(--sk-grad-gold); color: #081625; font-weight: 800; padding: 12px; border-radius: 12px; text-decoration: none; margin-top: 10px; }
     .inp { width: 100%; padding: 11px 13px; border: 1px solid var(--border); border-radius: 10px; font-family: inherit; font-size: .95rem; margin-top: 6px; background: var(--card-subtle); color: var(--text); }
     .inp::placeholder { color: var(--muted); }
-    .btn-main { width: 100%; border: none; border-radius: 12px; padding: 14px; font-family: inherit; font-size: 1rem; font-weight: 900; cursor: pointer; background: linear-gradient(135deg, var(--teal-light), var(--teal)); color: #fff; margin-top: 12px; }
+    .btn-main { width: 100%; border: none; border-radius: 12px; padding: 14px; font-family: inherit; font-size: 1rem; font-weight: 800; cursor: pointer; background: var(--sk-navy); border: 1px solid var(--border-gold); color: #F3CF74; margin-top: 12px; }
     .btn-google { width: 100%; border: 1px solid var(--border-gold); border-radius: 12px; padding: 12px; font-family: inherit; font-size: .95rem; font-weight: 800; cursor: pointer; background: var(--card-subtle); color: var(--text); }
     .btn-google:hover { background: var(--gold-soft); }
     .btn-wa { display: block; text-align: center; margin-top: 10px; padding: 11px; border-radius: 12px; border: 1px solid rgba(16,185,129,.45); color: var(--teal-light); text-decoration: none; font-weight: 800; background: rgba(16,185,129,.12); }

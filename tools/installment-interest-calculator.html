@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>حاسبة القسط الحقيقي والفائدة الخفية | السكمنص</title>
+  <meta name="description" content="اكشف التكلفة الحقيقية للتقسيط ونسبة الفائدة الفعلية (فاليو، بنوك، شركات تقسيط) شاملة المقدم والمصاريف الإدارية." />
+  <link rel="canonical" href="https://sakamans.com/tools/installment-interest-calculator.html" />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../styles.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-inner">
+      <div class="brand"><span class="brand-badge">PRO</span><a href="../index.html" class="brand-name" style="text-decoration:none;">السكمنص</a></div>
+      <nav class="nav-links"><a href="index.html">كل الحاسبات</a><a href="../billing.html">اشترك الآن</a></nav>
+    </div>
+  </header>
+  <main class="container" style="padding:36px 0 70px; max-width:680px;">
+    <div class="card">
+      <h1>🧾 حاسبة القسط الحقيقي والفائدة الخفية</h1>
+      <p style="color:var(--muted); margin-top:6px; font-size:.95rem;">قبل ما تقسّط موبايل أو جهاز أو عربية، اعرف بتدفع زيادة كام فعلياً شاملة المصاريف الإدارية.</p>
+
+      <label style="display:block; margin-top:12px;">السعر الكاش للمنتج (ج.م)</label>
+      <input id="cash" type="number" value="30000" style="width:100%; padding:10px; border-radius:8px; border:1px solid var(--border);" />
+
+      <label style="display:block; margin-top:10px;">المقدم المدفوع (ج.م)</label>
+      <input id="down" type="number" value="5000" style="width:100%; padding:10px; border-radius:8px; border:1px solid var(--border);" />
+
+      <label style="display:block; margin-top:10px;">المصاريف الإدارية (تُدفع مرة واحدة) (ج.م)</label>
+      <input id="fees" type="number" value="1500" style="width:100%; padding:10px; border-radius:8px; border:1px solid var(--border);" />
+
+      <label style="display:block; margin-top:10px;">قيمة القسط الشهري (ج.م)</label>
+      <input id="emi" type="number" value="2800" style="width:100%; padding:10px; border-radius:8px; border:1px solid var(--border);" />
+
+      <label style="display:block; margin-top:10px;">عدد الشهور</label>
+      <input id="months" type="number" value="12" style="width:100%; padding:10px; border-radius:8px; border:1px solid var(--border);" />
+
+      <button onclick="calc()" class="btn-primary" style="width:100%; margin-top:14px; border:none; cursor:pointer;">اكشف التكلفة الحقيقية</button>
+      <div id="out" style="margin-top:14px; font-weight:800; font-size:1.05rem; line-height:1.75; color:var(--teal);"></div>
+    </div>
+
+    <div class="card" style="margin-top:18px; border:1px solid var(--border-gold); background:linear-gradient(135deg, var(--navy-deep), var(--navy-mid)); color:#fff;">
+      <h3 style="margin-bottom:6px;">📲 تابع كل أقساطك والتزاماتك تلقائياً على تطبيق السكمنص</h3>
+      <p style="font-size:.92rem; opacity:.9; margin-bottom:12px;">اعرف تأثير أي قسط جديد على «المسموح تصرفه النهاردة» ومدرج الطوارئ قبل ما تشتري.</p>
+      <div style="display:flex; gap:10px; flex-wrap:wrap;">
+        <a href="../download.html" class="btn btn-gold" style="text-decoration:none;">تحميل التطبيق مجاناً</a>
+        <a href="../billing.html" class="btn btn-outline" style="text-decoration:none; color:#fff; border-color:rgba(255,255,255,.35);">تعرّف على الباقات</a>
+      </div>
+    </div>
+  </main>
+  <script>
+    function calc(){
+      var cash = +document.getElementById('cash').value || 0;
+      var down = +document.getElementById('down').value || 0;
+      var fees = +document.getElementById('fees').value || 0;
+      var emi = +document.getElementById('emi').value || 0;
+      var months = Math.max(1, +document.getElementById('months').value || 1);
+      var totalPaid = down + fees + (emi * months);
+      var extra = totalPaid - cash;
+      var principal = Math.max(1, cash - down);
+      var flatRateAnnual = ((extra / principal) / (months / 12)) * 100;
+      document.getElementById('out').innerHTML =
+        'إجمالي ما ستدفعه فعلياً: ' + Math.round(totalPaid).toLocaleString() + ' ج.م<br>' +
+        'الزيادة عن الكاش (فائدة + مصاريف): <span style="color:#d97706;">' + Math.round(extra).toLocaleString() + ' ج.م</span><br>' +
+        'نسبة الزيادة السنوية التقريبية (Flat): <strong>' + flatRateAnnual.toFixed(1) + '%</strong> سنوياً';
+    }
+  </script>
+</body>
+</html>

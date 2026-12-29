@@ -16,6 +16,14 @@
       <button onclick="calc()" class="btn-primary" style="width:100%; margin-top:14px; border:none; cursor:pointer;">احسب التقسيم</button>
       <div id="out" style="margin-top:14px; font-weight:900; font-size:1.05rem; color:var(--teal);"></div>
     </div>
+    <div class="card" style="margin-top:18px; border:1px solid var(--border-gold); background:linear-gradient(135deg, var(--navy-deep), var(--navy-mid)); color:#fff;">
+      <h3 style="margin-bottom:6px;">📲 اعرف «المسموح تصرفه النهاردة» تلقائياً على السكمنص</h3>
+      <p style="font-size:.92rem; opacity:.9; margin-bottom:12px;">اضبط يوم قبضك، ودع التطبيق يحسب لك مصروفك الآمن يومياً ومدرج الطوارئ بالذكاء الاصطناعي.</p>
+      <div style="display:flex; gap:10px; flex-wrap:wrap;">
+        <a href="../download.html" class="btn btn-gold" style="text-decoration:none;">تحميل التطبيق مجاناً</a>
+        <a href="../billing.html" class="btn btn-outline" style="text-decoration:none; color:#fff; border-color:rgba(255,255,255,.35);">تعرّف على الباقات</a>
+      </div>
+    </div>
   </main>
   <script>function calc(){var i=+document.getElementById('inc').value||0,e=+document.getElementById('exp').value||0;document.getElementById('out').innerHTML='الاحتياجات (50%): '+(i*0.5).toFixed(0)+' | الرغبات (30%): '+(i*0.3).toFixed(0)+' | الادخار (20%): '+(i*0.2).toFixed(0)+' ج.م<br>صندوق الطوارئ المطلوب (6 شهور): '+(e*6).toLocaleString()+' ج.م';}</script>
 </body>

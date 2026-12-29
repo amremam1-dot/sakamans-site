@@ -1,0 +1,115 @@
+/* ==========================================================================
+   Sakamans (السكمنص) — Official Design Tokens (CSS Custom Properties)
+   Source of truth: lib/core/design_system/tokens/
+   ========================================================================== */
+
+:root {
+  /* Brand Identity — Sovereign Navy × Warm Brushed Gold */
+  --sk-navy: #0D2136;
+  --sk-navy-dark: #081625;
+  --sk-navy-mid: #123B5D;
+  --sk-navy-light: #4E7FA8;
+
+  --sk-gold: #E3B64B;
+  --sk-gold-light: #F3CF74;
+  --sk-gold-dark: #B88824;
+  --sk-gold-text-light: #9A6B12; /* WCAG AA 4.62:1 on #FFFFFF */
+  --sk-gold-surface-light: #FDF6E3;
+  --sk-gold-surface-dark: #1E1910;
+
+  /* Semantic Financial Colors */
+  --sk-income: #059669;
+  --sk-income-strong: #047857;
+  --sk-income-dark: #34D399;
+  --sk-income-bg-light: #ECFDF5;
+  --sk-income-bg-dark: #063B2C;
+
+  --sk-expense: #DC2626;
+  --sk-expense-dark: #F87171;
+  --sk-expense-bg-light: #FEF2F2;
+  --sk-expense-bg-dark: #3F1219;
+
+  --sk-transfer: #1D4ED8;
+  --sk-transfer-dark: #60A5FA;
+  --sk-transfer-bg-light: #EFF6FF;
+  --sk-transfer-bg-dark: #0C2A4D;
+
+  --sk-warning: #D97706;
+  --sk-warning-text-light: #B45309;
+  --sk-warning-dark: #FBBF24;
+  --sk-warning-bg-light: #FFFBEB;
+  --sk-warning-bg-dark: #3B2306;
+
+  --sk-info: #2563EB;
+
+  /* Subscription Tiers (zero off-brand purple) */
+  --sk-tier-free: #64748B;
+  --sk-tier-pro: #123B5D;
+  --sk-tier-vip: #E3B64B;
+  --sk-tier-elite: #081625;
+
+  /* Light Surfaces (Default) */
+  --sk-bg: #F4F6F9;
+  --sk-surface: #FFFFFF;
+  --sk-subtle-surface: #EEF2F6;
+  --sk-header-bg: #EAF0F6;
+  --sk-border: #DCE3EC;
+  --sk-border-subtle: #E8EEF5;
+  --sk-input-bg: #EEF2F6;
+  --sk-text: #0F172A;
+  --sk-text-muted: #475569;
+  --sk-text-tertiary: #64748B;
+
+  /* Gradients */
+  --sk-grad-hero: linear-gradient(135deg, #081625 0%, #0D2136 50%, #123B5D 100%);
+  --sk-grad-gold: linear-gradient(225deg, #B88824 0%, #E3B64B 100%);
+
+  /* Typography */
+  --sk-font-sans: 'Cairo', 'Segoe UI', Tahoma, sans-serif;
+
+  /* 8pt Spacing Scale */
+  --sk-space-xxs: 2px;
+  --sk-space-xs: 4px;
+  --sk-space-sm: 8px;
+  --sk-space-md: 12px;
+  --sk-space-base: 16px;
+  --sk-space-lg: 20px;
+  --sk-space-xl: 24px;
+  --sk-space-xxl: 32px;
+  --sk-space-xxxl: 40px;
+  --sk-space-huge: 48px;
+  --sk-space-massive: 64px;
+
+  /* Border Radius */
+  --sk-radius-xs: 4px;
+  --sk-radius-sm: 8px;
+  --sk-radius-md: 12px;
+  --sk-radius-lg: 16px;
+  --sk-radius-xl: 20px;
+  --sk-radius-xxl: 24px;
+  --sk-radius-pill: 999px;
+
+  /* Shadows (Light) */
+  --sk-shadow-1: 0 1px 4px rgba(0, 0, 0, 0.03);
+  --sk-shadow-2: 0 2px 8px rgba(0, 0, 0, 0.05);
+  --sk-shadow-3: 0 4px 14px rgba(0, 0, 0, 0.07);
+  --sk-shadow-4: 0 6px 20px rgba(0, 0, 0, 0.10);
+}
+
+[data-theme="dark"] {
+  --sk-bg: #0A1118;
+  --sk-surface: #121C26;
+  --sk-subtle-surface: #182534;
+  --sk-header-bg: #0D1620;
+  --sk-border: #243447;
+  --sk-border-subtle: #1B2838;
+  --sk-input-bg: #172330;
+  --sk-text: #F3F6F9;
+  --sk-text-muted: #9AAABB;
+  --sk-text-tertiary: #7C8FA4;
+
+  --sk-shadow-1: 0 1px 4px rgba(0, 0, 0, 0.30);
+  --sk-shadow-2: 0 2px 8px rgba(0, 0, 0, 0.40);
+  --sk-shadow-3: 0 4px 14px rgba(0, 0, 0, 0.50);
+  --sk-shadow-4: 0 6px 20px rgba(0, 0, 0, 0.60);
+}

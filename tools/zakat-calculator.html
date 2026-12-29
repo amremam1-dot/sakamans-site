@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>حاسبة زكاة المال والذهب في مصر | السكمنص</title>
+  <meta name="description" content="احسب زكاة المال والذهب والمدخرات والأسهم في مصر بدقة وفق نصاب 85 جرام ذهب عيار 24 مع خصم الديون المستحقة (2.5%)." />
+  <link rel="canonical" href="https://sakamans.com/tools/zakat-calculator.html" />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../styles.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-inner">
+      <div class="brand"><span class="brand-badge">PRO</span><a href="../index.html" class="brand-name" style="text-decoration:none;">السكمنص</a></div>
+      <nav class="nav-links"><a href="index.html">كل الحاسبات</a><a href="../billing.html">اشترك الآن</a></nav>
+    </div>
+  </header>
+  <main class="container" style="padding:36px 0 70px; max-width:680px;">
+    <div class="card">
+      <h1>🕌 حاسبة زكاة المال والذهب في مصر</h1>
+      <p style="color:var(--muted); margin-top:6px; font-size:.95rem;">يحسب النصاب تلقائياً على أساس <strong>85 جرام ذهب عيار 24</strong> مع نسبة الزكاة الشرعية <strong>2.5%</strong> بعد خصم الديون الحالة.</p>
+
+      <label style="display:block; margin-top:12px;">سعر جرام الذهب عيار 24 اليوم (ج.م)</label>
+      <input id="g24" type="number" value="4300" style="width:100%; padding:10px; border-radius:8px; border:1px solid var(--border);" />
+
+      <label style="display:block; margin-top:10px;">إجمالي الكاش والودائع والشهادات (ج.م)</label>
+      <input id="cash" type="number" value="150000" style="width:100%; padding:10px; border-radius:8px; border:1px solid var(--border);" />
+
+      <label style="display:block; margin-top:10px;">قيمة الذهب والفضة بغرض الادخار (ج.م)</label>
+      <input id="gold" type="number" value="100000" style="width:100%; padding:10px; border-radius:8px; border:1px solid var(--border);" />
+
+      <label style="display:block; margin-top:10px;">قيمة الأسهم وصناديق الاستثمار (ج.م)</label>
+      <input id="stocks" type="number" value="0" style="width:100%; padding:10px; border-radius:8px; border:1px solid var(--border);" />
+
+      <label style="display:block; margin-top:10px;">الديون والالتزامات الحالة الآن (تُخصم) (ج.م)</label>
+      <input id="debt" type="number" value="0" style="width:100%; padding:10px; border-radius:8px; border:1px solid var(--border);" />
+
+      <button onclick="calc()" class="btn-primary" style="width:100%; margin-top:14px; border:none; cursor:pointer;">احسب الزكاة المستحقة</button>
+      <div id="out" style="margin-top:14px; font-weight:800; font-size:1.05rem; line-height:1.7; color:var(--teal);"></div>
+    </div>
+
+    <div class="card" style="margin-top:18px; border:1px solid var(--border-gold); background:linear-gradient(135deg, var(--navy-deep), var(--navy-mid)); color:#fff;">
+      <h3 style="margin-bottom:6px;">📲 احفظ حساباتك وتابعها تلقائياً على تطبيق السكمنص</h3>
+      <p style="font-size:.92rem; opacity:.9; margin-bottom:12px;">تابع ذهبك بسعر الصاغة لحظياً، واحسب زكاتك تلقائياً كل عام مع قراءة رسائل البنوك وإنستاباي.</p>
+      <div style="display:flex; gap:10px; flex-wrap:wrap;">
+        <a href="../download.html" class="btn btn-gold" style="text-decoration:none;">تحميل التطبيق مجاناً</a>
+        <a href="../billing.html" class="btn btn-outline" style="text-decoration:none; color:#fff; border-color:rgba(255,255,255,.35);">تعرّف على الباقات</a>
+      </div>
+    </div>
+  </main>
+  <script>
+    function calc(){
+      var g24 = +document.getElementById('g24').value || 0;
+      var cash = +document.getElementById('cash').value || 0;
+      var gold = +document.getElementById('gold').value || 0;
+      var stocks = +document.getElementById('stocks').value || 0;
+      var debt = +document.getElementById('debt').value || 0;
+      var nisab = g24 * 85;
+      var net = Math.max(0, cash + gold + stocks - debt);
+      var out = document.getElementById('out');
+      if (net < nisab) {
+        out.innerHTML = 'قيمة النصاب الحالية: ' + nisab.toLocaleString() + ' ج.م<br>صافي أموالك الزكوية: ' + net.toLocaleString() + ' ج.م<br>النتيجة: لم يبلغ النصاب بعد — لا تجب الزكاة حالياً.';
+      } else {
+        var zakat = net * 0.025;
+        out.innerHTML = 'قيمة النصاب الحالية: ' + nisab.toLocaleString() + ' ج.م<br>صافي أموالك الزكوية: ' + net.toLocaleString() + ' ج.م<br>✅ الزكاة المستحقة (2.5%): <span style="font-size:1.25rem; color:#d97706;">' + Math.round(zakat).toLocaleString() + ' ج.م</span>';
+      }
+    }
+  </script>
+</body>
+</html>

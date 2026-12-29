@@ -4,8 +4,8 @@
   "description": "مديرك المالي الشخصي الذكي لإدارة المحافظ، الذهب، العملات، والالتزامات.",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#07111C",
-  "theme_color": "#0B253C",
+  "background_color": "#0A1118",
+  "theme_color": "#0D2136",
   "icons": [
     {
       "src": "/assets/favicon.png",

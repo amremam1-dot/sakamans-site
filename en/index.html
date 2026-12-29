@@ -1,11 +1,11 @@
 <!doctype html>
-<html lang="en" dir="ltr">
+<html lang="en" dir="ltr" data-theme="dark">
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Sakamans (السكمنص) — Smart Personal Wealth & Finance Manager</title>
   <meta name="description" content="Manage all your wallets, bank accounts, gold, FX, installments, warranties, and AI financial advice in one secure app built for Egypt." />
-  <meta name="theme-color" content="#0B253C" />
+  <meta name="theme-color" content="#0D2136" />
   <link rel="canonical" href="https://sakamans.com/en/" />
   <link rel="alternate" hreflang="ar" href="https://sakamans.com/" />
   <link rel="alternate" hreflang="en" href="https://sakamans.com/en/" />
@@ -101,11 +101,11 @@
       </div>
 
       <div class="hero-visual">
-        <div class="floating-chip chip-top">📈 Real-time net worth & liquidity</div>
+        <div class="floating-chip chip-top"><span class="chip-dot"></span> Real-time net worth & liquidity</div>
         <div class="phone-frame">
           <img src="/assets/screenshots/en/01_home.jpg" alt="Sakamans app home screen" width="330" height="715" fetchpriority="high" />
         </div>
-        <div class="floating-chip chip-bottom">🤖 AI Financial Advisor</div>
+        <div class="floating-chip chip-bottom"><span class="chip-dot income"></span> AI Financial Advisor</div>
       </div>
     </section>
 
@@ -118,33 +118,45 @@
         </div>
 
         <div class="grid-3">
-          <article class="card reveal">
-            <div class="card-icon">💳</div>
+          <article class="card card-accent accent-bank reveal">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="2"/><line x1="2" y1="10" x2="22" y2="10"/></svg>
+            </div>
             <h3>All Wallets & Accounts</h3>
             <p>Bank accounts, cash, mobile wallets, and credit cards unified with real net-worth and available-liquidity calculations.</p>
           </article>
-          <article class="card reveal">
-            <div class="card-icon teal">🤖</div>
+          <article class="card card-accent accent-navy reveal">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a4 4 0 0 1 4 4v2a4 4 0 0 1-8 0V6a4 4 0 0 1 4-4z"/><path d="M6 21v-2a4 4 0 0 1 4-4h4a4 4 0 0 1 4 4v2"/><circle cx="19" cy="6" r="2"/></svg>
+            </div>
             <h3>AI Financial Advisor</h3>
             <p>Ask practical questions about spending, savings, and purchases — answered directly from your own financial context.</p>
           </article>
-          <article class="card reveal">
-            <div class="card-icon">🪙</div>
+          <article class="card card-accent accent-gold reveal">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/><polyline points="17 6 23 6 23 12"/></svg>
+            </div>
             <h3>Gold, FX & Investments</h3>
             <p>Track bullion, certificates, stocks, and multi-currency balances with live market valuation and P&amp;L insight.</p>
           </article>
-          <article class="card reveal">
-            <div class="card-icon teal">📩</div>
+          <article class="card card-accent accent-cash reveal">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+            </div>
             <h3>Smart Bank SMS Parsing</h3>
             <p>Turn bank transaction alerts into categorized entries automatically — zero bank passwords or OTPs ever requested.</p>
           </article>
-          <article class="card reveal">
-            <div class="card-icon">📅</div>
+          <article class="card card-accent accent-warn reveal">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+            </div>
             <h3>Installments & Warranties</h3>
             <p>Get timely reminders before bills, installments, subscriptions, and product warranties expire.</p>
           </article>
-          <article class="card reveal">
-            <div class="card-icon teal">📊</div>
+          <article class="card card-accent accent-credit reveal">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            </div>
             <h3>Clear Reports & Analytics</h3>
             <p>Understand exactly where your money goes with monthly comparisons, savings rates, and runway indicators.</p>
           </article>
@@ -213,14 +225,14 @@
         </div>
 
         <div class="grid-3">
-          <div class="pricing-card reveal">
+          <div class="pricing-card tier-free reveal">
             <h3>Free</h3>
             <div class="price-num">0 EGP</div>
             <p style="color:var(--muted)">Essential personal tracking</p>
             <ul class="price-list">
-              <li>2 Wallets, 1 Credit Card, 2 Assets</li>
+              <li>3 Wallets (Cash + Bank + E-Wallet), 1 Credit Card, 2 Assets</li>
               <li>1 Gam'iya, 2 Installments, 1 Project</li>
-              <li>15 auto-SMS entries / month</li>
+              <li>20 auto-SMS entries / month</li>
               <li>5 AI chats + 2 Voice/OCR / day</li>
               <li>Existing data is never deleted</li>
             </ul>
@@ -243,18 +255,18 @@
             <a href="/billing.html" class="btn btn-gold">Subscribe via InstaPay / Play</a>
           </div>
 
-          <div class="pricing-card reveal">
-            <span class="pricing-ribbon" style="background:linear-gradient(135deg,#10B981,#087F6E);color:#fff">Full Power</span>
-            <h3>VIP 👑</h3>
+          <div class="pricing-card tier-vip reveal">
+            <span class="pricing-ribbon ribbon-navy">Family &amp; Wealth</span>
+            <h3>VIP</h3>
             <div class="price-num" data-price-annual="1,199 EGP / yr" data-price-monthly="149 EGP / mo">1,199 EGP / yr</div>
-            <p style="color:var(--muted)" data-note-annual="≈ 100 EGP/mo (Save 33%) • Prorated upgrade" data-note-monthly="Billed monthly • Prorated upgrade from PRO">≈ 100 EGP/mo (Save 33%) • Prorated upgrade</p>
+            <p style="color:var(--muted)" data-note-annual="≈ 100 EGP/mo (≈ 50 EGP/person for Household) • Prorated upgrade" data-note-monthly="Billed monthly • Includes Shared Household (2+) &amp; prorated upgrade">≈ 100 EGP/mo (≈ 50 EGP/person for Household) • Prorated upgrade</p>
             <ul class="price-list">
               <li>Everything in PRO</li>
+              <li>Shared Household for 2+ members in one subscription</li>
               <li>200 AI chats + 100 Voice/OCR / day</li>
               <li>Binance sync + Market Shock &amp; Gold simulator</li>
-              <li>Mining, Custody, Projects P&amp;L &amp; Household</li>
-              <li>Security Vault (Password &amp; Guardian Vault)</li>
-              <li>External API, AI CFO Memory &amp; Priority Support</li>
+              <li>Mining, Custody &amp; Projects P&amp;L</li>
+              <li>Security Vault (Password &amp; Guardian) + API &amp; CFO Memory</li>
             </ul>
             <a href="/billing.html" class="btn btn-teal">Get VIP</a>
           </div>
